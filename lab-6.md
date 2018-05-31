@@ -1,10 +1,11 @@
 ## Лабораторная №6
 
-```plantuml
-  Bob -> Alice : hello
-  Alice -> Bob : Go Away
+### Как вставить картинку ссылкой на текст PlantUML:
+
 ```
+![blah](http://www.plantuml.com/plantuml/proxy?
+idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/uml-2.txt)
+```
+### Результат:
 
-## Sequence Diagrams
-
-![Alt text](https://g.gravizo.com/source/svg?https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/uml-3.txt)
+![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/uml-2.txt)
