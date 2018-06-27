@@ -1,4 +1,4 @@
-## Электронные дневники практики
+## Электронные дневники [практики](https://github.com/stankin/design-2018/wiki/practice)
 
 [Список в Google Docs](https://docs.google.com/spreadsheets/d/1alWrq3wUfVkQtVK4WjNfR9XEOddUfoe6hj5nkJvTTjk)
 
