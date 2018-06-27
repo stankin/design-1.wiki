@@ -3,7 +3,7 @@
 [Список в Google Docs](https://docs.google.com/spreadsheets/d/1alWrq3wUfVkQtVK4WjNfR9XEOddUfoe6hj5nkJvTTjk)
 
 ### Группа ИДБ 15-12	
-* [Бабин С.И.](https://serapunga.github.io)
+* [Бабин С.И.](https://github.com/serapunga/serapunga.github.io/wiki)
 * [Маслова Я.К.](https://00JaD00.github.io)
 * [Титаренков А.В.](https://Different99.github.io)
 * [Родинов И.Н.](https://DoubleD0wn.github.io)
