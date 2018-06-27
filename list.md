@@ -7,7 +7,7 @@
 * [Маслова Я.К.](https://00JaD00.github.io)
 * [Титаренков А.В.](https://Different99.github.io)
 * [Родинов И.Н.](https://DoubleD0wn.github.io)
-* [Заведеева Т.В.](https://fxkk44.github.io)
+* [Заведеева Т.В.](https://github.com/FXKK44/FXKK44.github.io/wiki)
 
 ### Группа ИДБ 15-13	
 * [Абрамов Д.В.](https://Stankin-Abramov.github.io)
