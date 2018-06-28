@@ -17,6 +17,7 @@
 * [Маслихин В.С.](https://vadimmaslikhin.github.io)
 * [Кислов М.С.](https://m.kisslov.github.io)
 * [Поляков М.А.](https://mpoles.github.io)
+* [Головцов В.К.](https://github.com/Slippp/GolovtsovVladimir.github.io)
 
 ### Группа ИДБ 15-14	
 * [Неведров Б.С.](https://MrBarista.github.io)
