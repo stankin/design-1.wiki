@@ -25,3 +25,4 @@
 * [Бояринцева И.Д.](https://Boyarintseval.github.io)
 * [Белов Д.Д.](https://github.com/AriyWariy/AriyWariy.github.io/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA)
 * [Спиридонова К.С.](https://github.com/Miragencia/Miragencia.GitHub.IO/wiki)
+* [Жирков Ф.В,](https://github.com/Fedyazh/Fedyazh.github.io/wiki)
