@@ -21,6 +21,6 @@
 ### Группа ИДБ 15-14	
 * [Неведров Б.С.](https://MrBarista.github.io)
 * [Попов В.С.](https://slava6370.github.io)
-* [Бояринцева И.Д.](https://Boyarintseval.github.io)
+* [Бояринцева И.Д.](https://github.com/BoyarintsevaI/BoyarintsevaI.github.io/wiki/%D0%9E%D0%B3%D0%BB%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5)
 * [Белов Д.Д.](https://AriyWariy.github.io)
 * [Спиридонова К.С.](https://github.com/Miragencia/Miragencia.GitHub.IO/wiki)
