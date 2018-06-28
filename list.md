@@ -22,3 +22,4 @@
 * [Попов В.С.](https://slava6370.github.io)
 * [Бояринцева И.Д.](https://Boyarintseval.github.io)
 * [Белов Д.Д.](https://AriyWariy.github.io)
+* [Спиридонова К.С.](https://github.com/Miragencia/Miragencia.GitHub.IO/wiki)
