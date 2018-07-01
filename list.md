@@ -9,6 +9,7 @@
 * [Родинов И.Н.](https://DoubleD0wn.github.io)
 * [Заведеева Т.В.](https://github.com/FXKK44/FXKK44.github.io/wiki)
 * [Королецкий П.В.](https://github.com/ndkator/ndkator.github.io/wiki)
+* [Кулаков К.Г.](https://github.com/EniLyks/.github.io/wiki)
 * [Марков А.А.](https://github.com/egoistos/egoistos.github.io/wiki)
 * [Григорьева Н.А.](https://github.com/GrigorevaNadezhda/GrigorevaNadezhda.github.io/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA)
 
