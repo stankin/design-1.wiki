@@ -25,7 +25,7 @@
 ### Группа ИДБ 15-14	
 * [Неведров Б.С.](https://github.com/MrBarista/MrBarista.github.IO/wiki)
 * [Попов В.С.](https://github.com/slava6370/slava6370.github.IO/wiki)
-* [Бояринцева И.Д.](https://github.com/BoyarintsevaI/BoyarintsevaI.github.io/wiki/%D0%9E%D0%B3%D0%BB%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5)
+* [Бояринцева И.Д.](https://github.com/BoyarintsevaI/BoyarintsevaI.github.io/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0)
 * [Белов Д.Д.](https://github.com/AriyWariy/AriyWariy.github.io/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA)
 * [Спиридонова К.С.](https://github.com/Miragencia/Miragencia.GitHub.IO/wiki)
 * [Жирков Ф.В.](https://github.com/Fedyazh/Fedyazh.github.io/wiki)
