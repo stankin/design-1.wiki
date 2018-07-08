@@ -30,3 +30,4 @@
 * [Спиридонова К.С.](https://github.com/Miragencia/Miragencia.GitHub.IO/wiki)
 * [Жирков Ф.В.](https://github.com/Fedyazh/Fedyazh.github.io/wiki)
 * [Муслимов Д.М.](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki)
+* [Ершов Д.С.](https://github.com/UnderTakerIsMyName/UnderTakerIsMyName.github.io/wiki)
