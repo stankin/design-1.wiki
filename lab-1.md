@@ -2,7 +2,7 @@
 
 ### GITHUB - информационная система коллективной разработки программных средств
   - Регистрация на [github.com](https://github.com)
-  - Создание личного проекта <имя>.github.io
+  - Создание личного проекта [<имя>.github.io](https://htmlacademy.ru/blog/99-github-as-hosting)
   - Создание файла readme.md в личном проекте с [бланком отчета о лабораторных работах](https://github.com/okoff/okoff.github.io/blob/master/oop/lab1/README.md)
 
 ### RAMUS - программное средство разработки структурно-функциональных моделей
@@ -16,6 +16,9 @@
 
 ### PLANTUML - программное средство автоматической генерации UML-диаграмм
   - Создание диаграммы классов для диаграммы "шесть вопросов"()
-  - Сохранение [текста](https://github.com/okoff/okoff.github.io/blob/master/oop/lab1/uml-1.txt) и рисунка ![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/lab1/uml-1.txt) диаграммы классов
+  - Сохранение [текста](https://github.com/okoff/okoff.github.io/blob/master/oop/lab1/uml-1.txt)<br> 
+и рисунка ![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/lab1/uml-1.txt) диаграммы классов
   - Создание диаграммы прецедентов для диаграммы "шесть вопросов"
-  - Сохранение [текста](https://github.com/okoff/okoff.github.io/blob/master/oop/lab1/uml-2.txt) и рисунка![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/lab1/uml-2.txt) [диаграммы прецедентов](http://www.plantuml.com/plantuml/png/fSwnJWCn30RWkNuAgnCCbNW01BqodvIDEKfC6rqIdnm7X2ZlZhcZq9qXalFvb-rzKo_QIuOsfJfxyGLzK1RyWCt1X-aet6jyucpqV4fAi1b4-6sLGxQ81LaYoJLzNithZO9lzE-9cLuKbL7IyQGOar3Gn1NMUzqT-eRRcQHnVTp-wBXguTWp_QfRy2zq-Luk7HQmPdfD-cuDXxiTtWotOE-x7C7MtP-jSZ0Qd1zi4-ofnbxo5m00)
+  - Сохранение [текста](https://github.com/okoff/okoff.github.io/blob/master/oop/lab1/uml-2.txt)<br>
+и рисунка![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/lab1/uml-2.txt)<br>
+[диаграммы прецедентов](http://www.plantuml.com/plantuml/png/fSwnJWCn30RWkNuAgnCCbNW01BqodvIDEKfC6rqIdnm7X2ZlZhcZq9qXalFvb-rzKo_QIuOsfJfxyGLzK1RyWCt1X-aet6jyucpqV4fAi1b4-6sLGxQ81LaYoJLzNithZO9lzE-9cLuKbL7IyQGOar3Gn1NMUzqT-eRRcQHnVTp-wBXguTWp_QfRy2zq-Luk7HQmPdfD-cuDXxiTtWotOE-x7C7MtP-jSZ0Qd1zi4-ofnbxo5m00)
