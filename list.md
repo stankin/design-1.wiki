@@ -19,6 +19,7 @@
 * [Соловьева Л.В.](https://desmoll.github.io)
 * [Маслихин В.С.](https://vadimmaslikhin.github.io)
 * [Кислов М.С.](https://m.kisslov.github.io)
+* [Майорко Д.С.](https://github.com/DenisMayorko/DenisMayorko.github.io/wiki/Главная)
 * [Поляков М.А.](https://mpoles.github.io)
 * [Головцов В.К.](https://github.com/Slippp/GolovtsovVladimir.github.io/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA)
 * [Бармина В.А.](https://github.com/lerchicperch/lerchicperch.github.io/wiki/Incredible-summer-practice)
