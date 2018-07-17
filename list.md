@@ -25,6 +25,7 @@
 * [Бармина В.А.](https://github.com/lerchicperch/lerchicperch.github.io/wiki/Incredible-summer-practice)
 * [Федотов И.В.](https://github.com/vanya97/vanya97.github.io/wiki/Work)
 * [Роменкова М.В.](https://github.com/rom8888/romenkova.github.io/wiki)
+* [Прокофьев К.В.](https://github.com/really562/really562.github.io/wiki/Практика)
 
 ### Группа ИДБ 15-14	
 * [Неведров Б.С.](https://github.com/MrBarista/MrBarista.github.IO/wiki)
