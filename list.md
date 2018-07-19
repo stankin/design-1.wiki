@@ -15,7 +15,7 @@
 * [Щенников И.Р.](https://github.com/proff1337q/is.github.io/wiki)
 
 ### Группа ИДБ 15-13	
-* [Абрамов Д.В.](https://Stankin-Abramov.github.io)
+* [Абрамов Д.В.](https://github.com/Stankin-Abramov/Stankin-Abramov.github.io/wiki)
 * [Соловьева Л.В.](https://desmoll.github.io)
 * [Маслихин В.С.](https://vadimmaslikhin.github.io)
 * [Кислов М.С.](https://m.kisslov.github.io)
