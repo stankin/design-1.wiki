@@ -28,6 +28,7 @@
 * [Прокофьев К.В.](https://github.com/really562/really562.github.io/wiki/Практика)
 * [Степанов Е.С.](https://github.com/insiteslol/insites.github.io/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F)
 * [Коссов Г.О.](https://github.com/rf3d/rf3d.github.io/wiki/Дневник-по-практике)
+* [Мухина А.Е.](https://github.com/MuhinaAlexandra/MukhinaAlexandra.github.io/wiki)
 
 ### Группа ИДБ 15-14	
 * [Неведров Б.С.](https://github.com/MrBarista/MrBarista.github.IO/wiki)
