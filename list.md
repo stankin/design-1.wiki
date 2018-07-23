@@ -8,6 +8,7 @@
 * [Титаренков А.В.](https://github.com/Different99/different99.github.io/wiki)
 * [Родинов И.Н.](https://github.com/DoubleD0wn/-/wiki)
 * [Заведеева Т.В.](https://github.com/FXKK44/FXKK44.github.io/wiki)
+* [Колов М.А.](https://github.com/KolovMaksim/github.io/wiki)
 * [Королецкий П.В.](https://github.com/ndkator/ndkator.github.io/wiki)
 * [Кулаков К.Г.](https://github.com/EniLyks/.github.io/wiki)
 * [Медведь А.Я.](https://github.com/alekseimedved/alekseimedved.github.io/wiki)
