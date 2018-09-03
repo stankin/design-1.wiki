@@ -25,7 +25,7 @@
 
 * **[Семинар 3](https://github.com/stankin/design-2018/wiki/sem3) Паттерны в анализе, проектировании, разработке ПО**
 
-* **[Семинар 4](https://github.com/stankin/design-2018/wiki/sem4) Антипаттерны]**
+* **[Семинар 4](https://github.com/stankin/design-2018/wiki/sem4) Антипаттерны**
 
 ## Лабораторные работы
 
