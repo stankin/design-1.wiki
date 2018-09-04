@@ -17,7 +17,7 @@
 * [Григорьева Н.А.](https://github.com/GrigorevaNadezhda/GrigorevaNadezhda.github.io/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA)
 * [Щенников И.Р.](https://github.com/proff1337q/is.github.io/wiki)
 * [Подмарькова В.С.](https://github.com/victoriapdmr/victoriapdm.github.io/wiki)
-* [Тренькина М.О.](https://github.com/mtrenkina/mtrenkina.github.io/wiki/Дневник-практиканта-Тренькиной-М.О.)
+* [Тренькина М.О.](https://github.com/mtrenkina/mtrenkina.github.io/wiki/)
 
 ### Группа ИДБ 15-13	
 * [Абрамов Д.В.](https://github.com/Stankin-Abramov/Stankin-Abramov.github.io/wiki)
