@@ -18,6 +18,7 @@
 * [Щенников И.Р.](https://github.com/proff1337q/is.github.io/wiki)
 * [Подмарькова В.С.](https://github.com/victoriapdmr/victoriapdm.github.io/wiki)
 * [Тренькина М.О.](https://github.com/mtrenkina/mtrenkina.github.io/wiki/Дневник-практиканта)
+* [Тупикова А.О.]
 
 ### Группа ИДБ 15-13	
 * [Абрамов Д.В.](https://github.com/Stankin-Abramov/Stankin-Abramov.github.io/wiki)
