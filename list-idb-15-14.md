@@ -4,7 +4,7 @@
 
 Арустамян	Кимик
 
-Балаганский	Алексей
+[Балаганский	Алексей](https://github.com/Highlanderstankin/Balaganskiy.githup.io)
 
 Белов	Дмитрий
 
