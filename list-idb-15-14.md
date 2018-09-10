@@ -32,7 +32,7 @@
 
 Неведров	Борис
 
-Пелих	Василий
+[Пелих Василий](https://github.com/vasiliypelikh/vasya/README.md)
 
 Попов	Вячеслав
 
