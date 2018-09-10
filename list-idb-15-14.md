@@ -8,7 +8,7 @@
 
 Белов	Дмитрий
 
-Бобко Алексей
+[Бобко Алексей] (https://github.com/AlekseyBob/aleks.github.io)
 
 Бояринцева	Ирина
 
