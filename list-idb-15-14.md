@@ -2,7 +2,7 @@
 
 Андреев	Антон
 
-Арустамян	Кимик
+[Арустамян	Кимик](https://github.com/Kimoshka/kimik.github.io)
 
 [Балаганский	Алексей](https://github.com/Highlanderstankin/Balaganskiy.githup.io)
 
