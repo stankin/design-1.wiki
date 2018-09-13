@@ -16,6 +16,7 @@
   - Добавление ссылки на модель в файл [readme.md](https://github.com/okoff/okoff.github.io/blob/master/README.md)
 
 ### PLANTUML - программное средство автоматической генерации UML-диаграмм
+  - Переход на общедоступный ресурс [PLANTUML](http://www.plantuml.com/plantuml/uml/SyfFKj2rKt3CoKnELR1Io4ZDoSa70000)
   - Создание диаграммы классов для диаграммы "шесть вопросов"()
   - Сохранение [текста](https://github.com/okoff/okoff.github.io/blob/master/oop/lab1/uml-1.txt) и рисунка<br>
 ![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/lab1/uml-1.txt)<br>
