@@ -23,3 +23,9 @@
   - Сохранение [текста](https://github.com/okoff/okoff.github.io/blob/master/oop/lab1/uml-2.txt) и рисунка<br>
 ![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/lab1/uml-2.txt)<br>
 [диаграммы прецедентов](http://www.plantuml.com/plantuml/png/fSwnJWCn30RWkNuAgnCCbNW01BqodvIDEKfC6rqIdnm7X2ZlZhcZq9qXalFvb-rzKo_QIuOsfJfxyGLzK1RyWCt1X-aet6jyucpqV4fAi1b4-6sLGxQ81LaYoJLzNithZO9lzE-9cLuKbL7IyQGOar3Gn1NMUzqT-eRRcQHnVTp-wBXguTWp_QfRy2zq-Luk7HQmPdfD-cuDXxiTtWotOE-x7C7MtP-jSZ0Qd1zi4-ofnbxo5m00)
+
+### Индивидуальная работа - воплотить в жизнь собственный проект по созданию IDEF0-диаграммы, выполнив его согласно продемонстрированным инструкциям, получив в личном репозитории отчёт со ссылками на:
+  - Создание индивидуальной IDEF0-диаграммы, сохранение и загрузка её (c расширением .rsf) в личный репозиторий;
+  - Открытие собственного проекта в веб-браузере, получение и сохранение модели в развернутом виде (можно в виде изображения);
+  - Создание диаграммы классов для индивидуального проекта, сохранение кода в отдельном файле (с расширением .txt) и получившегося изображения;
+  - Создание диаграммы прецедентов для индивидуального проекта, сохранение кода в отдельном файле (с расширением .txt) и получившегося изображения;
