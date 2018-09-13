@@ -10,6 +10,7 @@
   - Создание учебной IDEF0-диаграммы "шесть вопросов" [из шаблона](https://github.com/okoff/okoff.github.io/blob/master/oop/lab1/sixq.rsf)
   - Открытие проекта в веб-браузере, получение и сохранение модели в развернутом виде
 ![none](https://github.com/okoff/okoff.github.io/blob/master/oop/lab1/2018-06-04_18-23-08.png)
+  - Выбрав в левом столбце свою модель
 ![none](https://github.com/okoff/okoff.github.io/blob/master/oop/lab1/2018-06-04_18-25-20.png)
   - Загрузка модели в [репозиторий личного проекта](https://github.com/okoff/okoff.github.io/tree/master/oop/lab1)
   - Добавление ссылки на модель в файл [readme.md](https://github.com/okoff/okoff.github.io/blob/master/README.md)
