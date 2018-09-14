@@ -10,7 +10,7 @@
 * [Заведеева Т.В.](https://github.com/FXKK44/FXKK44.github.io/wiki)
 * [Епанешникова В.В.](https://github.com/VittoTory/Practice/wiki)
 * [Колов М.А.](https://github.com/KolovMaksim/github.io/wiki)
-* [Королецкий П.В.](https://github.com/ndkator/ndkator.github.io/wiki)
+* [Королецкий П.В.](https://github.com/ndkator/network-practice.github.io)
 * [Кулаков К.Г.](https://github.com/EniLyks/.github.io/wiki)
 * [Медведь А.Я.](https://github.com/alekseimedved/alekseimedved.github.io/wiki)
 * [Марков А.А.](https://github.com/egoistos/egoistos.github.io/wiki)
