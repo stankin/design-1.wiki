@@ -8,7 +8,7 @@
 5. Ковалдов Дмитрий
 6. Колов Максим
 7. Корешков Алексей
-8. [Королецкий Павел](https://github.com/ndkator/StankinDesign.github.io)
+8. [Королецкий Павел](https://github.com/ndkator/ndkator.github.io)
 9. Лопатин Андрей
 10. Марков Антон
 11. Маслова Яна
