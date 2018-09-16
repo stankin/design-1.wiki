@@ -36,6 +36,6 @@
 
 Попов	Вячеслав
 
-Семенова	Ирина
+[Семенова	Ирина](https://github.com/IrinaSemenova/semen.github.io/blob/master/README.md)
 
 Спиридонова	Ксения
