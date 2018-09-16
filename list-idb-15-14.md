@@ -24,7 +24,7 @@
 
 Мамыкина	Милана
 
-Материкин	Василий
+[Материкин Василий](https://github.com/VasilyMaterikin/VasilyMaterikin.github.io/blob/master/README.md)
 
 Можаев	Михаил
 
