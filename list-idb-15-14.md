@@ -12,7 +12,7 @@
 
 Бояринцева	Ирина
 
-[Демидова	Мария] (https://github.com/MariyaDemidova/MariyaDemidova.github.io)
+[Демидова	Мария](https://github.com/MariyaDemidova/MariyaDemidova.github.io)
 
 [Дунджер Александр](https://github.com/AleksandarD95/aleksandard95.github.io)
 
