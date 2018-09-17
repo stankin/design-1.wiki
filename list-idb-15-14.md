@@ -34,7 +34,7 @@
 
 [Пелих Василий](https://github.com/vasiliypelikh/vasya/README.md)
 
-Попов	Вячеслав
+[Попов	Вячеслав](https://github.com/slava6370/slava.github.io/blob/master/README.md)
 
 [Семенова	Ирина](https://github.com/IrinaSemenova/semen.github.io/blob/master/README.md)
 
