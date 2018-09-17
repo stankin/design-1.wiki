@@ -10,7 +10,7 @@
 
 [Бобко Алексей](https://github.com/AlekseyBob/aleks.github.io)
 
-Бояринцева	Ирина
+[Бояринцева	Ирина](https://github.com/BoyarintsevaI/projectSystem.github.io)
 
 [Демидова	Мария](https://github.com/MariyaDemidova/MariyaDemidova.github.io)
 
