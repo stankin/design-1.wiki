@@ -6,7 +6,7 @@
 
 [Балаганский	Алексей](https://github.com/Highlanderstankin/Balaganskiy.githup.io)
 
-Белов	Дмитрий
+[Белов	Дмитрий](https://github.com/AriyWariy/AriyWariy.github.io)
 
 [Бобко Алексей](https://github.com/AlekseyBob/aleks.github.io)
 
