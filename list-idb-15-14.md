@@ -38,4 +38,4 @@
 
 [Семенова	Ирина](https://github.com/IrinaSemenova/semen.github.io/blob/master/README.md)
 
-Спиридонова	Ксения
+[Спиридонова	Ксения](https://github.com/Miragencia/SpiridonovaKS.GitHub.IO)
