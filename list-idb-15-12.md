@@ -14,7 +14,7 @@
 11. [Маслова Яна](https://github.com/00JaD00/00JaD00-gidhub.io)
 12. Медведь Алексей
 13. Подмарькова Виктория
-14. Почепко Марк
+14. [Почепко Марк](https://github.com/ko1k/github.io)
 15. Родионов Игорь
 16. [Степаненков Иван](https://github.com/Drajious/Stepanenkov-Ivan)
 17. Титаренков Александр
