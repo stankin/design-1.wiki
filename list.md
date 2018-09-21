@@ -20,7 +20,7 @@
 * [Тренькина М.О.](https://github.com/mtrenkina/mtrenkina.github.io/wiki/Дневник-практиканта)
 * [Тупикова А.О.](https://github.com/TyNasOl/TyNasOl.github.io/wiki)
 * [Ковалдов Д.И.](https://github.com/Weasley8/Weasley8.github.io/wiki)
-* [Корешков А.В.](https://github.com/AlexeyKoreshkov/AlexeyKoreshkov.github.io/wiki)
+* [Корешков А.В.](https://github.com/AlexeyKoreshkov/AlexeyKoreshkov-github.io/wiki)
 
 ### Группа ИДБ 15-13	
 * [Абрамов Д.В.](https://github.com/Stankin-Abramov/Stankin-Abramov.github.io/wiki)
