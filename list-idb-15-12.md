@@ -11,7 +11,7 @@
 8. [Королецкий Павел](https://github.com/ndkator/ndkator.github.io)
 9. Лопатин Андрей
 10. [Марков Антон](https://github.com/egoistos/MarkovAA)
-11. Маслова Яна
+11. [Маслова Яна](https://github.com/00JaD00/00JaD00-gidhub.io)
 12. Медведь Алексей
 13. Подмарькова Виктория
 14. Почепко Марк
