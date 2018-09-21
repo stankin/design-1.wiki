@@ -7,7 +7,7 @@
 4. [Заведеева Татьяна](https://github.com/FXKK44/PIS_TanZ)
 5. Ковалдов Дмитрий
 6. Колов Максим
-7. Корешков Алексей
+7. [Корешков Алексей](https://github.com/AlexeyKoreshkov/pis2018)
 8. [Королецкий Павел](https://github.com/ndkator/ndkator.github.io)
 9. Лопатин Андрей
 10. [Марков Антон](https://github.com/egoistos/MarkovAA)
