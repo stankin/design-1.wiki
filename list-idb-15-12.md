@@ -3,7 +3,7 @@
 
 1. [Бабин Сергей](https://github.com/serapunga/serapunga.github.io)
 2. Григорьева Надежда
-3. Епанешникова Виктория
+3. [Епанешникова Виктория] (https://github.com/VittoTory/Design-IS)
 4. [Заведеева Татьяна](https://github.com/FXKK44/PIS_TanZ)
 5. Ковалдов Дмитрий
 6. Колов Максим
