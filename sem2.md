@@ -1,3 +1,4 @@
+# Семинар 2 Понятия системы, надсистемы, подсистемы
 # ИДБ-15-14
 ### [Семенова Ирина](https://github.com/IrinaSemenova/semen.github.io/blob/master/README.md)
 * Система - шкаф
