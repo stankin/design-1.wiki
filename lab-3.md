@@ -17,5 +17,16 @@
 - Завершение редактирование readme.md (Отчет о 3 лабораторных)
 ***
 
-Для выполнения данной лабораторной работы Вам потребуется применить все навыки полученные во время обучения на лекции и произвести декомпозицию (DFD) 1-2 процессов протекающих в вашей модели. Информация для общего доступа:
+Для выполнения данной лабораторной работы Вам потребуется применить все навыки полученные во время обучения на лекции и произвести декомпозицию (DFD) 1-2 процессов протекающих в вашей модели.
+Подробный пример декомпозиции для блока "Принять оплату" с покупателем и кассиром в качестве исполнителей:
 ![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd1.png)
+![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd2.png)
+![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd3.png)
+![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd4.png)
+![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd5.png)
+![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd6.png)
+![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd7.png)
+![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd8.png)
+![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd9.png)
+![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd10.png)
+![x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd11.png)
