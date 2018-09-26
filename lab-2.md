@@ -18,9 +18,6 @@
 - Сохранение текста и рисунка диаграммы прецедентов
 - Добавление ссылок на тексты и рисунки в файл readme.md
 
-
-Сюда надо скопировать общее описание лабораторной работы и **совместными усилиями** детализировать его.
-
 Ссылки:
 1. [Все шаблоны и примеры](https://github.com/okoff/okoff.github.io/tree/master/oop/lab2)
 2. [Шаблон PDC без тильд](https://github.com/okoff/okoff.github.io/blob/master/oop/lab2/pdc-tilda.rsf)
