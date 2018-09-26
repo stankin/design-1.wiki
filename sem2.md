@@ -8,7 +8,7 @@
 * Система - Город
 * Подсистема - Улица
 * Надсистема - Страна
-### [Балаганский Алексей] (https://github.com/Highlanderstankin/Balaganskiy.github.io)
+### [Балаганский Алексей](https://github.com/Highlanderstankin/Balaganskiy.github.io)
 * Система - Квартира
 * Подсистема - Комната
 * Надсистема - Дом
