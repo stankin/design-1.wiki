@@ -18,4 +18,4 @@
 ***
 
 Для выполнения данной лабораторной работы Вам потребуется применить все навыки полученные во время обучения на лекции и произвести декомпозицию (DFD) 1-2 процессов протекающих в вашей модели. Информация для общего доступа:
-[x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd1.png)
+[!x](https://github.com/Dimonda/Lagutenko.github.io/blob/master/dfd1.png)
