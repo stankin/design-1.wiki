@@ -5,7 +5,7 @@
 2. Григорьева Надежда
 3. [Епанешникова Виктория](https://github.com/VittoTory/Design-IS)
 4. [Заведеева Татьяна](https://github.com/FXKK44/PIS_TanZ)
-5. Ковалдов Дмитрий
+5. [Ковалдов Дмитрий](https://github.com/Weasley8/Dmitry.github.io)
 6. Колов Максим
 7. [Корешков Алексей](https://github.com/AlexeyKoreshkov/pis2018)
 8. [Королецкий Павел](https://github.com/ndkator/ndkator.github.io)
