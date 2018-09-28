@@ -11,6 +11,28 @@
 
 # ИДБ-15-12
 
+### [Бабин Сергей](https://github.com/serapunga/serapunga.github.io)
+### [Григорьева Надежда]()
+### [Епанешникова Виктория]()
+### [Заведеева Татьяна](https://github.com/FXKK44/PIS_TanZ)
+### [Ковалдов Дмитрий]()
+### [Колов Максим]()
+### [Корешков Алексей](https://github.com/AlexeyKoreshkov/pis2018)
+### [Королецкий Павел](https://github.com/ndkator/ndkator.github.io)
+### [Лопатин Андрей]()
+### [Марков Антон](https://github.com/egoistos/MarkovAA)
+### [Маслова Яна](https://github.com/00JaD00/00JaD00-gidhub.io)
+### [Медведь Алексей]()
+### [Подмарькова Виктория]()
+### [Почепко Марк](https://github.com/ko1k/github.io)
+### [Родионов Игорь]()
+### [Степаненков Иван](https://github.com/Drajious/Stepanenkov-Ivan)
+### [Титаренков Александр]()
+### [Тренькина Маргарита]()
+### [Тупикова Анастасия](https://github.com/TyNasOl/TyNasOl.github.io)  
+### [Цаплева Ольга](https://github.com/olyafelicity/Design2018Tsapleva)
+### [Щенников Илья]()
+
 # ИДБ-15-13
 
 # ИДБ-15-14
