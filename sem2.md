@@ -29,7 +29,15 @@
 ### [Степаненков Иван](https://github.com/Drajious/Stepanenkov-Ivan)
 ### [Титаренков Александр]()
 ### [Тренькина Маргарита]()
-### [Тупикова Анастасия](https://github.com/TyNasOl/TyNasOl.github.io)  
+### [Тупикова Анастасия](https://github.com/TyNasOl/TyNasOl.github.io)   
+
+
+ "Плохой" системы, подсистемы, надсистемы.
+* Система - Камень  
+* Подсистема - Песчинка  
+* Надсистема - Пляж  
+ 
+
 ### [Цаплева Ольга](https://github.com/olyafelicity/Design2018Tsapleva)
 ### [Щенников Илья]()
 
