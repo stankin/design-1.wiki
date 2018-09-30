@@ -21,4 +21,4 @@
 18. Тренькина Маргарита
 19. [Тупикова Анастасия](https://github.com/TyNasOl/TyNasOl.github.io)
 20. [Цаплева Ольга](https://github.com/olyafelicity/Design2018Tsapleva)
-21. Щенников Илья
+21. [Щенников Илья](https://github.com/proff1337q/is.github.io)
