@@ -66,8 +66,37 @@
 ### [Щенников Илья]()
 
 # ИДБ-15-13
-
 # ИДБ-15-14
+### [Абакумцев Роман](https://github.com/AbakumtsevRoman/laba1.github.io)
+### [Андреев Антон]()
+### [Арустамян Кимик](https://github.com/Kimoshka/Kimoshka.github.io)
+### [Балаганский Алексей](https://github.com/Highlanderstankin/Balaganskiy.githup.io)
+1. Хорошая система:
+* Система - Квартира
+* Подсистема - Комната
+* Надсистема - Дом
+2. Плохая система:
+* Система - пенёк
+* Подсистема - корни
+* Надсистема - лес
+### [Белов Дмитрий](https://github.com/AriyWariy/AriyWariy.github.io)
+### [Бобко Алексей](https://github.com/AlekseyBob/aleks.github.io)
+### [Бояринцева Ирина](https://github.com/BoyarintsevaI/projectSystem.github.io)
+### [Демидова Мария](https://github.com/MariyaDemidova/MariyaDemidova.github.io)
+### [Дунджер Александр](https://github.com/AleksandarD95/aleksandard95.github.io)
+### [Ершов Дмитрий]()
+### [Жирков Фёдор]()
+### [Кайшев Денис](https://github.com/topenkoff/topenkoff.github.io/blob/master/README.md)
+* Система - Город
+* Подсистема - Улица
+* Надсистема - Страна
+### [Мамыкина Милана]()
+### [Материкин Василий](https://github.com/VasilyMaterikin/VasilyMaterikin.github.io/blob/master/README.md)
+### [Можаев Михаил]()
+### [Муслимов Данияр]()
+### [Неведров Борис]()
+### [Пелих Василий](https://github.com/vasiliypelikh/vasya/README.md)
+### [Попов Вячеслав](https://github.com/slava6370/slava.github.io/blob/master/README.md)
 ### [Семенова Ирина](https://github.com/IrinaSemenova/semen.github.io/blob/master/README.md)
 1. Хорошая система:
 * Система - шкаф
@@ -77,16 +106,4 @@
 * Система - столб
 * Подсистема - щепка
 * Надсистема - поле
-### Кайшев Денис
-* Система - Город
-* Подсистема - Улица
-* Надсистема - Страна
-### [Балаганский Алексей](https://github.com/Highlanderstankin/Balaganskiy.github.io)
-1. Хорошая система:
-* Система - Квартира
-* Подсистема - Комната
-* Надсистема - Дом
-2. Плохая система:
-* Система - пенёк
-* Подсистема - корни
-* Надсистема - лес
+### [Спиридонова Ксения](https://github.com/Miragencia/SpiridonovaKS.GitHub.IO)
