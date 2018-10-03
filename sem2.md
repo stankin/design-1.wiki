@@ -84,6 +84,27 @@
 ### [Щенников Илья]()
 
 # ИДБ-15-13
+### [Абрамов Дмитрий]()
+### [Бармина Валерия](https://github.com/lerchicperch/Labs)
+### [Волгушев Иван]()
+### [Головцов Владимир](https://github.com/Slippp/--15-13-2018-/wiki)
+### [Кан Вадим](https://github.com/facyman/kan.github.io)
+### [Кислов Михаил]()
+### [Коссов Глеб](https://github.com/rf3d/kossov.github.io)
+### [Луцкий Михаил]()
+### [Майорко Денис](https://github.com/DenisMayorko/InformationSystemProjection/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0)
+### [Маслихин Вадим]()
+### [Машкова Татьяна]()
+### [Мухина Александра]()
+### [Пескина Маргарита](https://github.com/MPeskina/LAB2018)
+### [Поляков Михаил](https://mpoles.github.io/)
+### [Прокофьев Кирилл](https://github.com/really562/prokofev.github.io)
+### [Роменкова Маргарита](https://github.com/romenkova/labs_standarts)
+### [Соловьева Людмила]()
+### [Степанов Евгений]()
+### [Федотов Иван]()
+### [Фролов Юрий]()
+
 # ИДБ-15-14
 ### [Абакумцев Роман](https://github.com/AbakumtsevRoman/laba1.github.io)
 ### [Андреев Антон]()
