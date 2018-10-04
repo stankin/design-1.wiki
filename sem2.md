@@ -135,10 +135,15 @@
 ### [Дунджер Александр](https://github.com/AleksandarD95/aleksandard95.github.io)
 ### [Ершов Дмитрий]()
 ### [Жирков Фёдор]()
-### [Кайшев Денис](https://github.com/topenkoff/topenkoff.github.io/blob/master/README.md)
+### [Кайшев Денис](https://github.com/topenkoff/topenkoff.github.io)
+1. Хорошая система:
 * Система - Город
 * Подсистема - Улица
 * Надсистема - Страна
+2. Плохая система:
+* Система - 
+* Подсистема - 
+* Надсистема -
 ### [Мамыкина Милана]()
 1. Хорошая система:
 * Система - класс
