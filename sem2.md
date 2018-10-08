@@ -150,7 +150,16 @@
 ### [Фролов Юрий]()
 
 # ИДБ-15-14
-### [Абакумцев Роман](https://github.com/AbakumtsevRoman/laba1.github.io)
+### [Абакумцев Роман](https://github.com/AbakumtsevRoman/laba1.github.io)  
+Плохая система:  
+* Надсистема - лес  
+* Система - дерево  
+* Подсистема - ветка  
+Хорошая система: 
+* Надсистема – завод  
+* Система – токарный цех  
+* Подсистема – токарный станок  
+
 ### [Андреев Антон]()
 ### [Арустамян Кимик](https://github.com/Kimoshka/Kimoshka.github.io)
 ### [Балаганский Алексей](https://github.com/Highlanderstankin/Balaganskiy.githup.io)
