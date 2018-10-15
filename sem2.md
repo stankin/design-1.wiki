@@ -212,6 +212,14 @@
 ### [Бобко Алексей](https://github.com/AlekseyBob/aleks.github.io)
 ### [Бояринцева Ирина](https://github.com/BoyarintsevaI/projectSystem.github.io)
 ### [Демидова Мария](https://github.com/MariyaDemidova/MariyaDemidova.github.io)
+1. Плохая система: 
+* Система - камень на дне океана 
+* Подсистема - примеси в камне 
+* Надсистема - океан 
+2. Хорошая система: 
+* Система - электронные пропуски в офис 
+* Подсистема - пропуск 
+* Надсистема - офис
 ### [Дунджер Александр](https://github.com/AleksandarD95/aleksandard95.github.io)
 ### [Ершов Дмитрий]()
 ### [Жирков Фёдор]()
