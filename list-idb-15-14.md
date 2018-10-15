@@ -30,7 +30,7 @@
 
 Муслимов	Данияр
 
-Неведров	Борис
+[Неведров	Борис] (https://github.com/MrBarista/bedalaga.github.io)  
 
 [Пелих Василий](https://github.com/vasiliypelikh/vasya/README.md)
 
