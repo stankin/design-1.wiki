@@ -1,6 +1,6 @@
 [Абакумцев	Роман](https://github.com/AbakumtsevRoman/laba1.github.io)
 
-Андреев	Антон
+[Андреев	Антон](https://github.com/aandreevstankin/stankin_2018)
 
 [Арустамян	Кимик](https://github.com/Kimoshka/kimik.github.io)
 
@@ -30,7 +30,7 @@
 
 Муслимов	Данияр
 
-[Неведров	Борис] (https://github.com/MrBarista/bedalaga.github.io)  
+[Неведров	Борис](https://github.com/MrBarista/bedalaga.github.io)  
 
 [Пелих Василий](https://github.com/vasiliypelikh/vasya/README.md)
 
