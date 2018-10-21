@@ -239,6 +239,14 @@
 ### [Белов Дмитрий](https://github.com/AriyWariy/AriyWariy.github.io)
 ### [Бобко Алексей](https://github.com/AlekseyBob/aleks.github.io)
 ### [Бояринцева Ирина](https://github.com/BoyarintsevaI/projectSystem.github.io)
+1. Плохая система: 
+* Система - стул 
+* Подсистема - ткань в обивке 
+* Надсистема - кухня 
+2. Хорошая система: 
+* Система - система СКУД в офисном здании 
+* Подсистема - турникет 
+* Надсистема - проходная в офисе
 ### [Демидова Мария](https://github.com/MariyaDemidova/MariyaDemidova.github.io)
 1. Плохая система: 
 * Система - камень на дне океана 
