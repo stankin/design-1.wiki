@@ -22,7 +22,7 @@
 
 [Кайшев Денис](https://github.com/topenkoff/topenkoff.github.io/blob/master/README.md)
 
-Мамыкина	Милана
+[Мамыкина	Милана](https://github.com/mamykina97/mamykina97.github.io/blob/master/README.md)
 
 [Материкин Василий](https://github.com/VasilyMaterikin/VasilyMaterikin.github.io/blob/master/README.md)
 
