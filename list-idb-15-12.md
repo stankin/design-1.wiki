@@ -13,7 +13,7 @@
 10. [Марков Антон](https://github.com/egoistos/MarkovAA)
 11. [Маслова Яна](https://github.com/00JaD00/00JaD00-gidhub.io)
 12. [Медведь Алексей](https://github.com/alekseimedved/design-2018)
-13. Подмарькова Виктория
+13. [Подмарькова Виктория](https://github.com/victoriapdmr/victoria.github.io)
 14. [Почепко Марк](https://github.com/ko1k/github.io)
 15. Родионов Игорь
 16. [Степаненков Иван](https://github.com/Drajious/Stepanenkov-Ivan)
