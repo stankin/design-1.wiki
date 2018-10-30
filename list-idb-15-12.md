@@ -12,7 +12,7 @@
 9. Лопатин Андрей
 10. [Марков Антон](https://github.com/egoistos/MarkovAA)
 11. [Маслова Яна](https://github.com/00JaD00/00JaD00-gidhub.io)
-12. Медведь Алексей
+12. [Медведь Алексей](https://github.com/alekseimedved/design-2018)
 13. Подмарькова Виктория
 14. [Почепко Марк](https://github.com/ko1k/github.io)
 15. Родионов Игорь
