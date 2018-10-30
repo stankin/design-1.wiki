@@ -18,5 +18,5 @@
 16) Волгушев Иван Петрович
 17) [Роменкова Маргарита Витальевна](https://github.com/romenkova/labs_standarts)
 18) Соловьева Людмила Владимировна
-19) [Степанов Евгений Сергеевич](https://github.com/insiteslol/StepanovLR.github.io/wiki)
+19) [Степанов Евгений Сергеевич](https://github.com/insiteslol/StepanovLR.github.io)
 20) Фролов Юрий Юрьевич
