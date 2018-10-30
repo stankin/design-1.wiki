@@ -199,7 +199,7 @@
 ### [Луцкий Михаил]()
 ### [Майорко Денис](https://github.com/DenisMayorko/InformationSystemProjection/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0)
 ### [Маслихин Вадим]()
-### [Машкова Татьяна]()
+### [Машкова Татьяна](https://github.com/sdfxxx-mashkova/IDB-15-13-Mashkova/wiki) (семинары расположены по ссылке)
 ### [Мухина Александра](https://github.com/MuhinaAlexandra/Lab2018) (В группе с [Пескиной](https://github.com/MPeskina/LAB2018) и [Барминой](https://github.com/lerchicperch/Labs) )
 1. Плохая система:
    * Система - капля дождя.
