@@ -2,7 +2,7 @@
 ## Отчёты о лабораторных работах
 1) [Абрамов Дмитрий Владимирович](https://github.com/Stankin-Abramov/IDB-15-13.Abramov)
 2) [Бармина Валерия Андреевна](https://github.com/lerchicperch/Labs)
-3) [Головцов Владимир Константинович](https://github.com/Slippp/--15-13-2018-/wiki)
+3) [Головцов Владимир Константинович](https://github.com/Slippp/--15-13-2018-)
 4) [Кан Вадим Вячеславович](https://github.com/facyman/kan.github.io)
 5) [Машкова Татьяна Александровна](https://github.com/sdfxxx-mashkova/IDB-15-13-Mashkova)
 6) [Коссов Глеб Олегович](https://github.com/rf3d/kossov.github.io)
