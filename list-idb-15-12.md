@@ -18,7 +18,7 @@
 15. Родионов Игорь
 16. [Степаненков Иван](https://github.com/Drajious/Stepanenkov-Ivan)
 17. Титаренков Александр
-18. Тренькина Маргарита
+18. [Тренькина Маргарита](https://github.com/mtrenkina/mtrenkina.github.io)
 19. [Тупикова Анастасия](https://github.com/TyNasOl/TyNasOl.github.io)
 20. [Цаплева Ольга](https://github.com/olyafelicity/Design2018Tsapleva)
 21. [Щенников Илья](https://github.com/proff1337q/is.github.io)
