@@ -253,7 +253,7 @@
 ### [Фролов Юрий]()
 
 # ИДБ-15-14
-### [Абакумцев Роман](https://github.com/AbakumtsevRoman/laba1.github.io)  
+### [Абакумцев Роман](https://github.com/AbakumtsevRoman/)  
 Плохая система:  
 * Надсистема - лес  
 * Система - дерево  
