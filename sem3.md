@@ -364,7 +364,7 @@ _Муда, мура, мури — Азбука бережливого произ
 ### [Фролов Юрий]()
 
 # ИДБ-15-14
-### [Абакумцев Роман](https://github.com/AbakumtsevRoman/laba1.github.io)
+### [Абакумцев Роман](https://github.com/AbakumtsevRoman/)
 
  *Задание 1.*  
 
