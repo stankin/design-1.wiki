@@ -28,7 +28,7 @@
 
 [Можаев	Михаил](https://github.com/programmer10110/informationSystemLabs)
 
-Муслимов	Данияр
+[Муслимов Данияр](https://github.com/DanMus95/pis_labs.github.io)
 
 [Неведров	Борис](https://github.com/MrBarista/bedalaga.github.io)  
 
