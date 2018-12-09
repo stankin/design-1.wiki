@@ -15,7 +15,7 @@
 12. [Медведь Алексей](https://github.com/alekseimedved/design-2018)
 13. [Подмарькова Виктория](https://github.com/victoriapdmr/victoria.github.io)
 14. [Почепко Марк](https://github.com/ko1k/github.io)
-15. [Родионов Игорь](https://github.com/DoubleD0wn/DoubleD0wn/github.io)
+15. [Родионов Игорь](https://github.com/DoubleD0wn/DoubleD0wn.github.io)
 16. [Степаненков Иван](https://github.com/Drajious/Stepanenkov-Ivan)
 17. Титаренков Александр
 18. [Тренькина Маргарита](https://github.com/mtrenkina/mtrenkina.github.io)
