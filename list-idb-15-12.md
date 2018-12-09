@@ -17,7 +17,7 @@
 14. [Почепко Марк](https://github.com/ko1k/github.io)
 15. [Родионов Игорь](https://github.com/DoubleD0wn/DoubleD0wn.github.io)
 16. [Степаненков Иван](https://github.com/Drajious/Stepanenkov-Ivan)
-17. Титаренков Александр
+17. Титаренков Александр(https://github.com/Different99/labs.guithub.io)
 18. [Тренькина Маргарита](https://github.com/mtrenkina/mtrenkina.github.io)
 19. [Тупикова Анастасия](https://github.com/TyNasOl/TyNasOl.github.io)
 20. [Цаплева Ольга](https://github.com/olyafelicity/Design2018Tsapleva)
