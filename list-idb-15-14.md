@@ -18,7 +18,7 @@
 
 Ершов	Дмитрий
 
-Жирков	Фёдор
+[Жирков Фёдор](https://github.com/Fedyazh/Fedyazh.github.io/blob/master/README.md)
 
 [Кайшев Денис](https://github.com/topenkoff/topenkoff.github.io/blob/master/README.md)
 
