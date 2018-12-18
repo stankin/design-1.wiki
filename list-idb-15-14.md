@@ -16,7 +16,7 @@
 
 [Дунджер Александр](https://github.com/AleksandarD95/aleksandard95.github.io)
 
-Ершов	Дмитрий
+[Ершов	Дмитрий](https://github.com/UnderTakerIsMyName/labs.github.io)
 
 [Жирков Фёдор](https://github.com/Fedyazh/Fedyazh.github.io/blob/master/README.md)
 
