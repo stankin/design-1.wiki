@@ -1,6 +1,6 @@
 [Абакумцев	Роман](https://github.com/AbakumtsevRoman/laba1-3.github.io)
 
-[Андреев	Антон](https://github.com/aandreevstankin/stankin_2018)
+[Андреев	Антон](https://github.com/aandreevstankin/stankin_2018/wiki)
 
 [Арустамян	Кимик](https://github.com/Kimoshka/kimik.github.io)
 
