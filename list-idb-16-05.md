@@ -1,0 +1,27 @@
+# Отчеты о лабораторных работах 2019
+
+## ИДБ-16-05		
+		
+1	[Анисимова	Полина](https://github.com/UNKNOWN/wiki/labs-2019)   
+2	[Будагян	Софья](https://github.com/UNKNOWN/wiki/labs-2019)   
+3	[Васильева	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)   
+4	[Гёнен	Дарья](https://github.com/UNKNOWN/wiki/labs-2019)   
+5	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
+6	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
+7	[Дьяков	Александр](https://github.com/UNKNOWN/wiki/labs-2019)   
+8	[Есипова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
+9	[Камышева	Марина](https://github.com/UNKNOWN/wiki/labs-2019)   
+10	[Касимовский	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
+11	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019)   
+12	[Лаверычев	Максим](https://github.com/UNKNOWN/wiki/labs-2019)   
+13	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
+14	[Лисица	Захар](https://github.com/UNKNOWN/wiki/labs-2019)   
+15	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
+16	[Микешин	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)      
+17	[Михайлова	Елена](https://github.com/UNKNOWN/wiki/labs-2019)      
+18	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)      
+19	[Ружейников	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)      
+20	[Семионова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)      
+21	[Тараненко	Андрей](https://github.com/UNKNOWN/wiki/labs-2019)      
+22	[Торхова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)      
+23	[Чистякова	Евгения](https://github.com/UNKNOWN/wiki/labs-2019)      
