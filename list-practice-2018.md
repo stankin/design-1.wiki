@@ -7,7 +7,7 @@
 * [Маслова Я.К.](https://github.com/00JaD00/00JaD00-gidhub.io/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA)
 * [Титаренков А.В.](https://github.com/Different99/different99.github.io/wiki)
 * [Родионов И.Н.](https://github.com/DoubleD0wn/DoubleD0wn.github.io/wiki)
-* [Заведеева Т.В.](https://github.com/FXKK44/FXKK44.github.io/wiki)
+* [Заведеева Т.В.](https://github.com/FXKK44/Praktika/wiki)
 * [Епанешникова В.В.](https://github.com/VittoTory/Practice/wiki)
 * [Колов М.А.](https://github.com/KolovMaksim/github.io/wiki)
 * [Королецкий П.В.](https://github.com/ndkator/network-practice.github.io/wiki)
