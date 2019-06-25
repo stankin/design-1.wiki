@@ -5,7 +5,7 @@
 3) [Головцов Владимир Константинович](https://github.com/Slippp/--15-13-2018-)
 4) [Кан Вадим Вячеславович](https://github.com/facyman/kan.github.io)
 5) [Машкова Татьяна Александровна](https://github.com/sdfxxx-mashkova/IDB-15-13-Mashkova)
-6) [Коссов Глеб Олегович](https://github.com/rf3d/kossov.github.io)
+6) [К.Г.О.](https://github.com/rf3d/kossov.github.io)
 7) [Мухина Александра Евгеньевна](https://github.com/MuhinaAlexandra/Lab2018)
 8) [Майорко Денис Сергеевич](https://github.com/DenisMayorko/InformationSystemProjection/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0)
 9) [Пескина Маргарита Александровна](https://github.com/MPeskina/LAB2018)
