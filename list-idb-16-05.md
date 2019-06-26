@@ -15,7 +15,7 @@
 11	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019)   
 12	[Лаверычев	Максим](https://github.com/UNKNOWN/wiki/labs-2019)   
 13	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
-14	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki)   
+14	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019)   
 15	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
 16	[Микешин	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)      
 17	[Михайлова	Елена](https://github.com/UNKNOWN/wiki/labs-2019)      
