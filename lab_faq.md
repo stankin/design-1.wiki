@@ -7,6 +7,6 @@
 
 </details>
 <details>
-<summary>Как загрузить IDEF0-диаграммe в свой репозиторий?</summary>
+<summary>Как загрузить IDEF0-диаграмму в свой репозиторий?</summary>
 
 </details>
