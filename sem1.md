@@ -15,6 +15,30 @@
 
 > Свои варианты нужно дописывать прямо сюда
 ## ИДБ-16-05
+## ИДБ-16-05		
+		
+1	[Анисимова	Полина](https://github.com/UNKNOWN/wiki/labs-2019)   
+2	[Васильева	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)   
+3	[Гёнен	Дарья](https://github.com/UNKNOWN/wiki/labs-2019)   
+4	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
+5	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
+6	[Дьяков	Александр](https://github.com/UNKNOWN/wiki/labs-2019)   
+7	[Есипова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
+8	[Касимовский	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
+9	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019)   
+10      [Кулаков	Константин](https://github.com/UNKNOWN/wiki/labs-2019)   
+11	[Лаверычев	Максим](https://github.com/UNKNOWN/wiki/labs-2019)   
+12	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
+13	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019)   
+14	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
+15      [Маслихин	Вадим](https://github.com/UNKNOWN/wiki/labs-2019)  
+16	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)      
+17	[Ружейников	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)      
+18	[Семионова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)      
+19      [Соловьева	Людмила](https://github.com/UNKNOWN/wiki/labs-2019)   
+20	[Тараненко	Андрей](https://github.com/UNKNOWN/wiki/labs-2019)      
+21	[Фролов	        Юрий](https://github.com/UNKNOWN/wiki/labs-2019)      
+22	[Чистякова	Евгения](https://github.com/UNKNOWN/wiki/labs-2019)      
 
 ## ИДБ-16-06
 
