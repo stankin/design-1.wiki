@@ -13,7 +13,7 @@
 9	[Галиулин	Фуркат](https://github.com/UNKNOWN/wiki/labs-2019)   
 10	[Горланова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
 11	[Гуров	Александр](https://github.com/GurovAA/guraa.github.io)   
-12	[Ильин	Даниил](https://Daniil-Ilin.github.io)   
+12	[Ильин	Даниил](https://github.com/Daniil-Ilin/Daniil-Ilin.github.io)   
 13	[Консулова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
 14	[Куканова	Марина](https://github.com/UNKNOWN/wiki/labs-2019)   
 15	[Лякишева	Марина](https://github.com/UNKNOWN/wiki/labs-2019)   
