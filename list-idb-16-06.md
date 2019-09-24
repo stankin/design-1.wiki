@@ -12,7 +12,7 @@
 8	[Воронин	Андрей](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Галиулин	Фуркат](https://github.com/UNKNOWN/wiki/labs-2019)   
 10	[Горланова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
-11	[Гуров	Александр](https://github.com/UNKNOWN/wiki/labs-2019)   
+11	[Гуров	Александр](https://github.com/GurovAA/guraa.github.io/blob/master/README.md)   
 12	[Ильин	Даниил](https://github.com/UNKNOWN/wiki/labs-2019)   
 13	[Консулова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
 14	[Куканова	Марина](https://github.com/UNKNOWN/wiki/labs-2019)   
