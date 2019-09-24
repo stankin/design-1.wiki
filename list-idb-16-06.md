@@ -9,7 +9,7 @@
 5	[Бабаян	Эрнест](https://github.com/Ernest0-Production/IDB-16-06)   
 6	[Беседин	Богдан](https://github.com/akumaB/Besedin.github.io)   
 7	[Будагян	Софья](https://github.com/UNKNOWN/wiki/labs-2019)   
-8	[Воронин	Андрей](https://github.com/Voronin98/Voronin.github.io)   
+8	[Воронин	Андрей](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Галиулин	Фуркат](https://github.com/UNKNOWN/wiki/labs-2019)   
 10	[Горланова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
 11	[Гуров	Александр](https://github.com/GurovAA/guraa.github.io)   
