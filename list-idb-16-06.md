@@ -7,7 +7,7 @@
 3	[Архипов	Семён](https://github.com/UNKNOWN/wiki/labs-2019)   
 4	[Аскаров	Владислав](https://github.com/UNKNOWN/wiki/labs-2019)   
 5	[Бабаян	Эрнест](https://github.com/Ernest0-Production/IDB-16-06)   
-6	[Беседин	Богдан](https://github.com/UNKNOWN/wiki/labs-2019)   
+6	[Беседин	Богдан](https://github.com/akumaB)   
 7	[Будагян	Софья](https://github.com/UNKNOWN/wiki/labs-2019)   
 8	[Воронин	Андрей](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Галиулин	Фуркат](https://github.com/UNKNOWN/wiki/labs-2019)   
