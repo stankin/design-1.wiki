@@ -190,7 +190,7 @@
 21	[Сурков Кирилл]()  
 22	[Черняк Николай]()  
 23	[Чистякова Ксения]()  
-24	[Якубова Вероника](https://github.com/Hoshi089/hello-world.wiki.git)  
+24	[Якубова Вероника](https://github.com/Hoshi089/hello-world/wiki/HomeWork-Seminar-1)  
 
 ## ИДБ-16-07
 
