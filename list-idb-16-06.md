@@ -10,7 +10,7 @@
 6	[Беседин	Богдан](https://github.com/sggst/Besedin.github.io)   
 7	[Будагян	Софья](https://github.com/UNKNOWN/wiki/labs-2019)   
 8	[Воронин	Андрей](https://github.com/Voronin98/Voronin.github.io)   
-9	[Галиулин	Фуркат](https://github.com/UNKNOWN/wiki/labs-2019)   
+9	[Галиулин	Фуркат](https://github.com/LsFurkat/LsFurkat.github.io)   
 10	[Горланова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
 11	[Гуров	Александр](https://github.com/GurovAA/guraa.github.io)   
 12	[Ильин	Даниил](https://github.com/Daniil-Ilin/Daniil-Ilin.github.io)   
