@@ -4,7 +4,7 @@
 
 1	[Абрамов	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
 2	[Агапов	Даниил](https://github.com/papintrydaga/papintrydaga.github.io)   
-3	[Архипов	Семён](https://s-arkhipov.github.io)   
+3	[Архипов	Семён](https://sarkhipov-stankin.github.io)   
 4	[Аскаров	Владислав](https://github.com/UNKNOWN/wiki/labs-2019)   
 5	[Бабаян	Эрнест](https://github.com/Ernest0-Production/IDB-16-06)   
 6	[Беседин	Богдан](https://github.com/sggst/Besedin.github.io)   
