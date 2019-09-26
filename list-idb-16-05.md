@@ -8,7 +8,7 @@
 4	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
 5	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
 6	[Дьяков	Александр](https://github.com/UNKNOWN/wiki/labs-2019)   
-7	[Есипова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
+7	[Есипова	Анна](https://github.com/EsipovaA/EsipovaA.github.io/wiki/Labs-2019)   
 8	[Касимовский	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019)   
 10      [Кулаков	Константин](https://github.com/UNKNOWN/wiki/labs-2019)   
