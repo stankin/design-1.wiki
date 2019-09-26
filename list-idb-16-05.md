@@ -23,4 +23,4 @@
 19      [Соловьева	Людмила](https://github.com/UNKNOWN/wiki/labs-2019)   
 20	[Тараненко	Андрей](https://github.com/kilzone007/kilzone007.github.io/wiki/labs-2019)      
 21	[Фролов	        Юрий](https://github.com/UNKNOWN/wiki/labs-2019)      
-22	[Чистякова	Евгения](https://github.com/UNKNOWN/wiki/labs-2019)      
+22	[Чистякова	Евгения](https://github.com/ChistyakovaE/ChistyakovaE.github.io)      
