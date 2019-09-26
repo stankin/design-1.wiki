@@ -21,6 +21,6 @@
 17	[Ружейников	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)      
 18	[Семионова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)      
 19      [Соловьева	Людмила](https://github.com/UNKNOWN/wiki/labs-2019)   
-20	[Тараненко	Андрей](https://github.com/UNKNOWN/wiki/labs-2019)      
+20	[Тараненко	Андрей](https://github.com/kilzone007/kilzone007.github.io/wiki/labs-2019)      
 21	[Фролов	        Юрий](https://github.com/UNKNOWN/wiki/labs-2019)      
 22	[Чистякова	Евгения](https://github.com/UNKNOWN/wiki/labs-2019)      
