@@ -7,7 +7,7 @@
 3	[Войтенко	Вадим](https://github.com/UNKNOWN/wiki/labs-2019)   
 4	[Гепнер	Иван](https://github.com/UNKNOWN/wiki/labs-2019)   
 5	[Демьянок	Никита](https://github.com/UNKNOWN/wiki/labs-2019)   
-6	[Дерменжи	Мария](https://github.com/UNKNOWN/wiki/labs-2019)   
+6	[Дерменжи	Мария](https://github.com/Keksylka/design-1/wiki/labs-2019)   
 7	[Искандерова	Лорена](https://github.com/IskenderovaLorena/design-1/wiki/wiki--labs--2019)   
 8	[Казюканов	Егор](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Кузиев	Джамшид](https://github.com/UNKNOWN/wiki/labs-2019)   
