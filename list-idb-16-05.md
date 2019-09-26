@@ -1,26 +1,30 @@
 # Отчеты о лабораторных работах 2019
 
 ## ИДБ-16-05		
-		
+
+### Подгруппа А		
 1	[Анисимова	Полина](https://github.com/UNKNOWN/wiki/labs-2019)   
 2	[Васильева	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)   
-3	[Гёнен	Дарья](https://github.com/UNKNOWN/wiki/labs-2019)   
-4	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
-5	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
-6	[Дьяков	Александр](https://github.com/UNKNOWN/wiki/labs-2019)   
-7	[Есипова	Анна](https://github.com/EsipovaA/EsipovaA.github.io/wiki/Labs-2019)   
-8	[Касимовский	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
-9	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019)   
-10      [Кулаков	Константин](https://github.com/UNKNOWN/wiki/labs-2019)   
-11	[Лаверычев	Максим](https://github.com/LaverychevM/laverychevM.github.io/wiki/labs-2019)   
-12	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
-13	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019)   
-14	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
-15      [Маслихин	Вадим](https://github.com/UNKNOWN/wiki/labs-2019)  
-16	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)      
-17	[Ружейников	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)      
-18	[Семионова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)      
-19      [Соловьева	Людмила](https://github.com/UNKNOWN/wiki/labs-2019)   
-20	[Тараненко	Андрей](https://github.com/kilzone007/kilzone007.github.io/wiki/labs-2019)      
-21	[Фролов	        Юрий](https://github.com/UNKNOWN/wiki/labs-2019)      
-22	[Чистякова	Евгения](https://github.com/ChistyakovaE/ChistyakovaE.github.io/wiki/labs-2019)      
+3	[Гёнен	Дарья](https://github.com/UNKNOWN/wiki/labs-2019)      
+4	[Есипова	Анна](https://github.com/EsipovaA/EsipovaA.github.io/wiki/Labs-2019)   
+5	[Касимовский	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
+6      [Кулаков	Константин](https://github.com/UNKNOWN/wiki/labs-2019)   
+7	[Лаверычев	Максим](https://github.com/LaverychevM/laverychevM.github.io/wiki/labs-2019)   
+8	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
+9	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)       
+10	[Тараненко	Андрей](https://github.com/kilzone007/kilzone007.github.io/wiki/labs-2019)          
+11	[Чистякова	Евгения](https://github.com/ChistyakovaE/ChistyakovaE.github.io/wiki/labs-2019)   
+
+### Подгруппа Б
+1	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)     
+2	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
+3	[Дьяков	Александр](https://github.com/UNKNOWN/wiki/labs-2019) 
+4	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019) 
+
+5	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019)   
+6	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019) 
+7      [Маслихин	Вадим](https://github.com/UNKNOWN/wiki/labs-2019) 
+8	[Ружейников	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)      
+9	[Семионова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)      
+10      [Соловьева	Людмила](https://github.com/UNKNOWN/wiki/labs-2019)  
+11	[Фролов	        Юрий](https://github.com/UNKNOWN/wiki/labs-2019)  
