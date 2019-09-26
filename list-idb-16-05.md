@@ -12,7 +12,7 @@
 8	[Касимовский	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019)   
 10      [Кулаков	Константин](https://github.com/UNKNOWN/wiki/labs-2019)   
-11	[Лаверычев	Максим](https://github.com/UNKNOWN/wiki/labs-2019)   
+11	[Лаверычев	Максим](https://github.com/LaverychevM/laverychevM.github.io/wiki/labs-2019)   
 12	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
 13	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019)   
 14	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
