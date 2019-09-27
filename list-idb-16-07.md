@@ -12,7 +12,7 @@
 8	[Казюканов	Егор](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Кузиев	Джамшид](https://github.com/kuziev16-07/wiki)   
 10	[Майоров	Павел](https://github.com/UNKNOWN/wiki/labs-2019)   
-11	[Махмудов	Бобурбек](https://github.com/bobs4462/wiki//tree/master/labs-2019)   
+11	[Махмудов	Бобурбек](https://github.com/bobs4462/wiki/)   
 12	[Мельникова	Влада](https://github.com/UNKNOWN/wiki/labs-2019)   
 13	[Мулляминов	Роман](https://github.com/UNKNOWN/wiki/labs-2019)   
 14	[Попова	Мария](https://github.com/UNKNOWN/wiki/labs-2019)   
