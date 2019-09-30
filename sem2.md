@@ -23,7 +23,7 @@
 8	[Касимовский	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019)   
 10      [Кулаков	Константин](https://github.com/UNKNOWN/wiki/labs-2019)   
-11	[Лаверычев	Максим](https://github.com/UNKNOWN/wiki/labs-2019)
+11	[Лаверычев	Максим](https://github.com/LaverychevM/laverychevM.github.io/wiki/Seminars)
 1. Плохая система:
 * Система - Рюкзак
 * Подсистема - Органайзер рюкзака
