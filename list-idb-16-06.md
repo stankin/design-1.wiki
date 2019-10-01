@@ -15,7 +15,7 @@
 11	[Гуров	Александр](https://github.com/GurovAA/guraa.github.io)   
 12	[Ильин	Даниил](https://github.com/Daniil-Ilin/Daniil-Ilin.github.io)   
 13	[Консулова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
-14	[Куканова	Марина](https://github.com/UNKNOWN/wiki/labs-2019)   
+14	[Куканова	Марина](https://github.com/Stankin-Kukanova/KukanovaMarina.github.io)   
 15	[Лякишева	Марина](https://github.com/OculusDei/wiki/labs-2019)   
 16	[Роменкова	Маргарита](https://github.com/UNKNOWN/wiki/labs-2019)   
 17	[Рубцов	Леонид](https://github.com/UNKNOWN/wiki/labs-2019)   
