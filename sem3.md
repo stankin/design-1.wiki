@@ -92,7 +92,7 @@ _Муда, мура, мури — Азбука бережливого произ
 6	[Беседин Богдан](https://github.com/sggst)  
 7	[Будагян Софья](https://github.com/UNKNOWN/wiki/labs-2019)  
 8	[Воронин Андрей](https://github.com/Voronin98)  
-9	[Галиулин Фуркат](https://github.com/LsFurkat/LsFurkat.github.io)
+9	[Галиулин Фуркат](https://github.com/LsFurkat/LsFurkat.github.io)   
 10	[Горланова Анна](https://github.com/GorlanovaAV)             
 11	[Гуров Александр](https://github.com/UNKNOWN/wiki/labs-2019)     
 12	[Ильин Даниил](https://github.com/Daniil-Ilin)   
