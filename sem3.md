@@ -115,7 +115,7 @@ _Муда, мура, мури — Азбука бережливого произ
 15	[Лякишева Марина](https://github.com/OculusDei)  
 16	[Роменкова Маргарита](https://github.com/UNKNOWN/wiki/labs-2019)  
 17	[Рубцов Леонид](https://github.com/Stio001/tutu)  
-18	[Рудов Илья](https://github.com/UNKNOWN/wiki/labs-2019)  
+18	[Рудов Илья](https://github.com/riccchforever/cntfucku/blob/master/README.md)  
 19	[Саберов Ринат](https://github.com/UNKNOWN/wiki/labs-2019)  
 20	[Степаненков Илья](https://github.com/UNKNOWN/wiki/labs-2019)  
 21	[Сурков Кирилл](https://github.com/UNKNOWN/wiki/labs-2019)    
