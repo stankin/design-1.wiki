@@ -121,5 +121,5 @@ _Муда, мура, мури — Азбука бережливого произ
 21	[Сурков Кирилл](https://github.com/UNKNOWN/wiki/labs-2019)    
 22	[Черняк Николай](https://github.com/UNKNOWN/wiki/labs-2019)  
 23	[Чистякова Ксения](https://github.com/UNKNOWN/wiki/labs-2019)  
-24	[Якубова Вероника](https://github.com/Hoshi089/hello-world/wiki/Seminar-2-HomeWork)  
+24	[Якубова Вероника](https://github.com/Hoshi089/hello-world/wiki/Homework-Seminar3)  
  
