@@ -472,7 +472,7 @@
 * Ограниченность во времени: текущий спринт. 
 
 22	[Черняк Николай](https://github.com/cmpunk551/seminars)  
-23	[Чистякова Ксения]()  
+23	[Чистякова Ксения](https://github.com/Hoshi089/hello-world/wiki/Chistyakova-Ksenia-Seminar1-3)  
 24	[Якубова Вероника](https://github.com/Hoshi089/hello-world/wiki/HomeWork-Seminar-1)  
 
 ## ИДБ-16-07
