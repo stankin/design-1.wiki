@@ -430,7 +430,7 @@
 
 16	[Роменкова Маргарита]()  
 17	[Рубцов Леонид](https://github.com/Stio001/tutu/)  
-18	[Рудов Илья]()  
+18	[Рудов Илья](https://github.com/riccchforever/cntfucku/blob/master/README.md)  
 19	[Саберов Ринат]()  
 20	[Степаненков Илья]()  
 21	[Сурков Кирилл](https://github.com/Spammen) 
