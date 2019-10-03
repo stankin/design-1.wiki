@@ -41,6 +41,7 @@
 16	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)      
 17	[Ружейников	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)      
 18	[Семионова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)
+
 Плохая система:
 * Система – журнал
 * Подсистема – полка
