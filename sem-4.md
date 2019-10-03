@@ -60,7 +60,7 @@ _**Антипаттерн** — это часто встречающиеся о�
 21	[Фролов	        Юрий](https://github.com/UNKNOWN/wiki/labs-2019)      
 22	[Чистякова	Евгения](https://github.com/UNKNOWN/wiki/labs-2019)
 
-## ИДБ-16-05	
+## ИДБ-16-06	
 
 2	[Агапов Даниил](https://github.com/papintrydaga)  
 
