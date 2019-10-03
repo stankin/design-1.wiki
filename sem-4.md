@@ -128,7 +128,7 @@ _**Антипаттерн** — это часто встречающиеся о�
 23 [Чистякова Ксения](https://github.com/Hoshi089/hello-world/wiki/Chistyakova-Ksenia-Seminar4)
 24 [Якубова Вероника](https://github.com/Hoshi089/hello-world/wiki/Seminar4-Homework)
 
-25 [Горланова Анна] () 
+25 [Горланова Анна](https://github.com/GorlanovaAV)
 * Антипаттерны разработки: 
 Вызов предка (Call super) -  для добавления функциональности методу класса-потомка нужно вызвать эти же методы класса-предка. 
 
