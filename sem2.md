@@ -40,7 +40,16 @@
 15      [Маслихин	Вадим](https://github.com/UNKNOWN/wiki/labs-2019)  
 16	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)      
 17	[Ружейников	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)      
-18	[Семионова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)      
+18	[Семионова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)
+Плохая система: 
+Система - журнал 
+Подсистема - полка 
+Надсистема - помещение 
+
+Хорошая система: 
+Система - электронная база данных пропусков в Яндекс помещение 
+Подсистема - пропуск 
+Надсистема - помещение Яндекс      
 19      [Соловьева	Людмила](https://github.com/UNKNOWN/wiki/labs-2019)   
 20	[Тараненко	Андрей](https://github.com/UNKNOWN/wiki/labs-2019)      
 21	[Фролов	        Юрий](https://github.com/UNKNOWN/wiki/labs-2019)      
