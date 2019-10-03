@@ -89,5 +89,5 @@ _**Антипаттерн** — это часто встречающиеся о�
 13	[Консулова Анна](https://github.com/AnnKons/stankin/wiki/S4)
 
 17 [Рубцов Леонид](https://github.com/Stio001/tutu)
-23 [Чистякова Ксения]()
+23 [Чистякова Ксения](https://github.com/Hoshi089/hello-world/wiki/Chistyakova-Ksenia-Seminar4)
 24 [Якубова Вероника](https://github.com/Hoshi089/hello-world/wiki/Seminar4-Homework)
