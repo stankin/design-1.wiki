@@ -214,7 +214,7 @@
 * Надсистема - Сьют динамического тестирования
 
  
-22	[Черняк Николай]()  
+22	[Черняк Николай](https://github.com/cmpunk551/seminars)  
 23	[Чистякова Ксения](https://github.com/Hoshi089/hello-world/wiki/Chistyakova-Ksenia-Seminar1-3)  
 24	[Якубова Вероника](https://github.com/Hoshi089/hello-world/wiki/Seminar-2-HomeWork)  
 
