@@ -318,6 +318,7 @@ Act (улучшение): сопоставление и систематизац
 5	[Демьянок	Никита](https://github.com/UNKNOWN/wiki/labs-2019)    
 6	[Дерменжи	Мария](https://github.com/Keksylka/Keksylka.github.io)   
 7	[Искандерова	Лорена](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io) 
+
 Задание 1.
 
 Пример цикла Деминга: продажа iphone
