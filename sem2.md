@@ -242,8 +242,8 @@
 
 ## ИДБ-16-07
 
-1	[Бада	Олуватимилехин]()   
-2	[Бойкова	Алена](https://github.com/BoykovaAS)
+1	[Бада	Олуватимилехин](https://github.com/tosin1307/Tosin1307.github.io)   
+2	[Бойкова	Алена](https://github.com/BoykovaAS/BoykovaAS.github.io)    
    1.	Плохая система:
 •	Система - Чашка
 •	Подсистема - Жидкость
@@ -253,10 +253,10 @@
 •	Подсистема – Сайт магазина чашек
 •	Надсистема – Заказчик 
 
-3	[Войтенко	Вадим]()   
-4	[Гепнер	Иван]()   
-5	[Демьянок	Никита]()   
-6	[Дерменжи	Мария](https://github.com/Keksylka)  
+3	[Войтенко	Вадим](https://github.com/waditi/waditi.github.io)     
+4	[Гепнер	Иван](https://github.com/UNKNOWN/wiki/labs-2019)   
+5	[Демьянок	Никита](https://github.com/UNKNOWN/wiki/labs-2019)    
+6	[Дерменжи	Мария](https://github.com/Keksylka/Keksylka.github.io)    
  1. "Плохая" система:
       * Система - женская сумка
       * Подсистема - ремешок
@@ -266,7 +266,7 @@
       * Подсистема - кандидаты
       * Надсистема - HR-агентство
 
-7	[Искандерова	Лорена]() 
+7	[Искандерова	Лорена](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io)   
   1. Плохая система: 
 * Система: контейнер 
 * Подсистема: пластиковая вилка 
@@ -277,14 +277,14 @@
 * Подсистема: зал 
 * Надсистема: театр 
 
-8	[Казюканов	Егор]()   
-9	[Кузиев	Джамшид]()   
-10	[Майоров	Павел]()   
-11	[Махмудов	Бобурбек]()   
-12	[Мельникова	Влада]()   
-13	[Мулляминов	Роман]()   
-14	[Попова	Мария]()   
-15	[Сергеев	Андрей]()  
+8	[Казюканов	Егор](https://github.com/egorkazyukanov/egorkazyukanov.github.io)   
+9	[Кузиев	Джамшид](https://github.com/kuziev16-07)   
+10	[Майоров	Павел](https://github.com/MaiorovP/MaiorovP.github.io)   
+11	[Махмудов	Бобурбек](https://github.com/bobs4462/bobs4462.github.io/)   
+12	[Мельникова	Влада](https://github.com/UNKNOWN/wiki/labs-2019)   
+13	[Мулляминов	Роман](https://github.com/UNKNOWN/wiki/labs-2019)   
+14	[Попова	Мария](https://github.com/isagel/isagel.github.io)   
+15	[Сергеев	Андрей](https://github.com/UNKNOWN/wiki/labs-2019)   
  1. Плохая система:
       * Система - журнальный стол
       * Подсистема - полка в столе
@@ -294,11 +294,11 @@
       * Подсистема - электронная книга
       * Надсистема - магазин
 
-16	[Скворцов	Антон]()   
-17	[Слученкова	Мария]()   
-18	[Стражева	Елена]()   
-19	[Тарбаев	Владимир]()   
-20	[Толокольникова	Анастасия]()   
+16	[Скворцов	Антон](https://github.com/UNKNOWN/wiki/labs-2019)   
+17	[Слученкова	Мария](https://github.com/UNKNOWN/wiki/labs-2019)   
+18	[Стражева	Елена](https://github.com/UNKNOWN/wiki/labs-2019)   
+19	[Тарбаев	Владимир](https://github.com/UNKNOWN/wiki/labs-2019)   
+20	[Толокольникова	Анастасия](https://github.com/AnastasyTol/AnastasyTol.github.io)   
 1. Плохая система:
   * Система: кровать.
   * Подсистема: спинка.
@@ -308,7 +308,7 @@
   * Подсистема: улица.
   * Надсистема: страна.
  
-21	[Уланович	Илья]()   
-22	[Чебыкин	Герман]()   
-23	[Шаров	Илья]()   
-24	[Шаров	Михаил]()  
+21	[Уланович	Илья](https://github.com/ilyuxa-sw97/UlanovichID.github.io)   
+22	[Чебыкин	Герман](https://github.com/GermanChebykin/GermanChebykin.github.io)   
+23	[Шаров	Илья](https://github.com/UNKNOWN/wiki/labs-2019)   
+24	[Шаров	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)   
