@@ -782,7 +782,7 @@
   * Значимость: упрощение работы сотрудникам.
   * Ограниченность во времени: есть.
 
-21	[Уланович	Илья](https://github.com/ilyuxa-sw97/UlanovichID.github.io)   
+21	[Уланович	Илья](https://github.com/ilyuxa-sw97/UlanovichID.github.io)        
 22	[Чебыкин	Герман](https://github.com/GermanChebykin/GermanChebykin.github.io) 
 23	[Шаров	Илья]()   
 24	[Шаров	Михаил]()   
