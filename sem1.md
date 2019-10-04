@@ -26,7 +26,7 @@
 7	[Есипова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
 8	[Касимовский	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019)   
-<details> <summary><a href="https://github.com/UNKNOWN/wiki/labs-2019">10      Кулаков	Константин</a></summary> <body>
+10	[Кулаков	Константин](https://github.com/UNKNOWN/wiki/labs-2019)  
 
 ### 1. 
 ##### Плохая система: валюта. 
