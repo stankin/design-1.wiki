@@ -21,7 +21,7 @@
 17	[Слученкова	Мария](https://github.com/UNKNOWN/wiki/labs-2019)   
 18	[Стражева	Елена](https://github.com/UNKNOWN/wiki/labs-2019)   
 19	[Тарбаев	Владимир](https://github.com/UNKNOWN/wiki/labs-2019)   
-20	[Толокольникова	Анастасия](https://github.com/AnastasyTol/TolokolnikovaAU/wiki/labs-2019)   
+20	[Толокольникова	Анастасия](https://github.com/AnastasyTol/AnastasyTol.github.io)   
 21	[Уланович	Илья](https://github.com/ilyuxa-sw97/UlanovichID.github.io/wiki)   
 22	[Чебыкин	Герман](https://github.com/UNKNOWN/wiki/labs-2019)   
 23	[Шаров	Илья](https://github.com/UNKNOWN/wiki/labs-2019)   
