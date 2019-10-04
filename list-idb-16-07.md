@@ -23,6 +23,6 @@
 19	[Тарбаев	Владимир](https://github.com/UNKNOWN/wiki/labs-2019)   
 20	[Толокольникова	Анастасия](https://github.com/AnastasyTol/AnastasyTol.github.io)   
 21	[Уланович	Илья](https://github.com/ilyuxa-sw97/UlanovichID.github.io/wiki)   
-22	[Чебыкин	Герман](https://github.com/UNKNOWN/wiki/labs-2019)   
+22	[Чебыкин	Герман](https://github.com/GermanChebykin/GermanChebykin.github.io)   
 23	[Шаров	Илья](https://github.com/UNKNOWN/wiki/labs-2019)   
 24	[Шаров	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)   
