@@ -8,7 +8,7 @@
 3	[Гёнен	Дарья](https://github.com/GenenD/GenenD.github.io/wiki/labs_2019)      
 4	[Есипова	Анна](https://github.com/EsipovaA/EsipovaA.github.io/wiki/Labs-2019)   
 5	[Касимовский	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
-6      [Кулаков	Константин](https://github.com/UNKNOWN/wiki/labs-2019)   
+6      [Кулаков	Константин](https://github.com/EniLyks/Repository-For-Wiki/wiki/Лабораторные-2019)   
 7	[Лаверычев	Максим](https://github.com/LaverychevM/laverychevM.github.io/wiki/labs-2019)   
 8	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)       
