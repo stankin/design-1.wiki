@@ -18,7 +18,7 @@
 14	[Попова	Мария](https://github.com/isagel/isagel.github.io)   
 15	[Сергеев	Андрей](https://github.com/UNKNOWN/wiki/labs-2019)   
 16	[Скворцов	Антон](https://github.com/UNKNOWN/wiki/labs-2019)   
-17	[Слученкова	Мария](https://github.com/UNKNOWN/wiki/labs-2019)   
+17	[Слученкова	Мария](https://github.com/hrjukke/hrjukke.github.io)   
 18	[Стражева	Елена](https://github.com/UNKNOWN/wiki/labs-2019)   
 19	[Тарбаев	Владимир](https://github.com/UNKNOWN/wiki/labs-2019)   
 20	[Толокольникова	Анастасия](https://github.com/AnastasyTol/AnastasyTol.github.io)   
