@@ -304,7 +304,7 @@
       * Надсистема - магазин
 
 16	[Скворцов	Антон](https://github.com/UNKNOWN/wiki/labs-2019)   
-17	[Слученкова	Мария](https://github.com/UNKNOWN/wiki/labs-2019)   
+17	[Слученкова	Мария](https://github.com/hrjukke/SluchenkovaMM-github.io)   
 18	[Стражева	Елена](https://github.com/UNKNOWN/wiki/labs-2019)   
 19	[Тарбаев	Владимир](https://github.com/UNKNOWN/wiki/labs-2019)   
 20	[Толокольникова	Анастасия](https://github.com/AnastasyTol/AnastasyTol.github.io)   
