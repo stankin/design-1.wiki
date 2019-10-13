@@ -19,7 +19,17 @@
 4	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
 5	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
 6	[Дьяков	Александр](https://github.com/UNKNOWN/wiki/labs-2019)   
-7	[Есипова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
+7	[Есипова	Анна](https://github.com/UNKNOWN/wiki/labs-2019) 
+1. Плохая система:
+* Система - кухонный гарнитур
+* Подсистема - ящик
+* Надсистема - кухня
+
+2. Система с целью:
+* Система - веб-сайт салона 
+* Подсистема - прайс-лист
+* Надсистема - салон красоты
+  
 8	[Касимовский	Алексей](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019)   
 10      [Кулаков	Константин](https://github.com/UNKNOWN/wiki/labs-2019)   
