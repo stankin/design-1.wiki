@@ -23,7 +23,7 @@
 5	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019)   
 6	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019) 
 7       [Маслихин	Вадим](https://github.com/UNKNOWN/wiki/labs-2019) 
-8	[Ружейников	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)      
+8	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/labs-2019)      
 9	[Семионова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)      
 10      [Соловьева	Людмила](https://github.com/UNKNOWN/wiki/labs-2019)  
 11	[Фролов	        Юрий](https://github.com/UNKNOWN/wiki/labs-2019)  
