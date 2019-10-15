@@ -23,6 +23,6 @@
 19	[Саберов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
 20	[Степаненков	Иван](https://github.com/UNKNOWN/wiki/labs-2019)   
 21	[Сурков	Кирилл](https://github.com/UNKNOWN/wiki/labs-2019)   
-22	[Черняк	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
+22	[Черняк	Николай](https://github.com/cmpunk551/labs)   
 23	[Чистякова	Ксения](https://github.com/UNKNOWN/wiki/labs-2019)   
 24	[Якубова	Вероника](https://github.com/Hoshi089/VeronikaYakubova.github.io)   
