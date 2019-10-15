@@ -49,7 +49,18 @@
 14	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
 15      [Маслихин	Вадим](https://github.com/UNKNOWN/wiki/labs-2019)  
 16	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)      
-17	[Ружейников	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)      
+17	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/labs-2019)
+
+Плохая система:
+* Система - Молоток
+* Подсистема - Гвоздодер молотка
+* Надсистема - Работник
+
+Система с целью:
+* Система - Автоматизация приема заявок
+* Подсистема - Внутренняя Wiki по тикетам
+* Надсистема - Портал компании
+      
 18	[Семионова	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)
 
 Плохая система:
