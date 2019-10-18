@@ -16,7 +16,7 @@
 12	[Мельникова	Влада](https://github.com/UNKNOWN/wiki/labs-2019)   
 13	[Мулляминов	Роман](https://github.com/UNKNOWN/wiki/labs-2019)   
 14	[Попова	Мария](https://github.com/isagel/isagel.github.io)   
-15	[Сергеев	Андрей](https://github.com/UNKNOWN/wiki/labs-2019)   
+15	[Сергеев	Андрей](https://github.com/Andreyfrech/Andreyfrech.github.io)   
 16	[Скворцов	Антон](https://github.com/CapitCamel/CapitanCamel.github.io)   
 17	[Слученкова	Мария](https://github.com/hrjukke/hrjukke.github.io)   
 18	[Стражева	Елена](https://github.com/StrazhevaEK/StrazhevaEK.github.io)   
