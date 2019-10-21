@@ -20,7 +20,7 @@
 16	[Роменкова	Маргарита](https://github.com/UNKNOWN/wiki/labs-2019)   
 17	[Рубцов	Леонид](https://github.com/UNKNOWN/wiki/labs-2019)   
 18	[Рудов	Илья](https://github.com/UNKNOWN/wiki/labs-2019)   
-19	[Саберов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
+19	[Саберов	Ринат](https://github.com/Rinat888/rinat888.github.io)   
 20	[Степаненков	Иван](https://github.com/UNKNOWN/wiki/labs-2019)   
 21	[Сурков	Кирилл](https://github.com/UNKNOWN/wiki/labs-2019)   
 22	[Черняк	Николай](https://github.com/cmpunk551/labs)   
