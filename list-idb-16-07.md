@@ -5,7 +5,7 @@
 1	[Бада	Олуватимилехин](https://github.com/tosin1307/Tosin1307.github.io)   
 2	[Бойкова	Алена](https://github.com/BoykovaAS/BoykovaAS.github.io)    
 3	[Войтенко	Вадим](https://github.com/waditi/waditi.github.io)     
-4	[Гепнер	Иван](https://github.com/UNKNOWN/wiki/labs-2019)   
+4	[Гепнер	Иван](https://github.com/IvanGPN/IvanGPN.github.IO)   
 5	[Демьянок	Никита](https://github.com/UNKNOWN/wiki/labs-2019)    
 6	[Дерменжи	Мария](https://github.com/Keksylka/Keksylka.github.io)   
 7	[Искандерова	Лорена](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io)   
