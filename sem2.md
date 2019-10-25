@@ -367,7 +367,15 @@
   * Подсистема: улица.
   * Надсистема: страна.
  
-21	[Уланович	Илья](https://github.com/ilyuxa-sw97/UlanovichID.github.io)   
+21	[Уланович	Илья](https://github.com/ilyuxa-sw97/UlanovichID.github.io)
+1. Плохая система:
+  * Система: кровать.
+  * Подсистема: спинка.
+  * Надсистема: спальня.
+2. Хорошая система: 
+  * Система: город.
+  * Подсистема: улица.
+  * Надсистема: страна.   
 22	[Чебыкин	Герман](https://github.com/GermanChebykin/GermanChebykin.github.io)   
 23	[Шаров	Илья](https://github.com/UNKNOWN/wiki/labs-2019)   
 24	[Шаров	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)   
