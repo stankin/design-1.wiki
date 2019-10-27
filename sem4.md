@@ -59,7 +59,7 @@ _**Антипаттерн** — это часто встречающиеся о�
 14	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
 15      [Маслихин	Вадим](https://github.com/UNKNOWN/wiki/labs-2019)  
 16	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)      
-17	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/labs-2019)
+17	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/Seminars)
 
 1. **Антипаттерны разработки** -  Равиоли-код (Ravioli code, или «пельмени») - объекты настолько «склеены» между собой, что практически не допускают рефакторинга;
 2. **Архитектурные антипаттерны** - Раздувание ПО (Software bloat) - разрешение последующим версиям системы требовать все больше и больше ресурсов;
