@@ -58,7 +58,7 @@
 14	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
 15      [Маслихин	Вадим](https://github.com/UNKNOWN/wiki/labs-2019)  
 16	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)      
-17	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/labs-2019)
+17	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/Seminars)
 
 Плохая система:
 * Система - Молоток
