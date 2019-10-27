@@ -208,7 +208,7 @@
 14	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
 15      [Маслихин	Вадим](https://github.com/UNKNOWN/wiki/labs-2019)  
 16	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)      
-17	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/labs-2019)
+17	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/Seminars)
 1. Плохая система: молоток. Является инструментом, для достижения цели (забить гвозди), но сам по себе не имеет цели.
 
 2.1 Пример "плохого проекта" неавтоматизируемой системы: сделать заказ.
