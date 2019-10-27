@@ -102,7 +102,7 @@ _Муда, мура, мури — Азбука бережливого произ
 14	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019)   
 15      [Маслихин	Вадим](https://github.com/UNKNOWN/wiki/labs-2019)  
 16	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)      
-17	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/labs-2019)
+17	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/Seminars)
 
    Задание 1: Пример цикла Деминга: разработка портала для приема заявок на техническую поддержку
 * Plan (планирование): постановка целей и задач, составление технического задания, определение необходимых модулей и взаимосвязей.
