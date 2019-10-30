@@ -7,18 +7,7 @@
 
 </details>
 <details>
-<summary>Как загрузить IDEF0-диаграмму в свой репозиторий?</summary>
-
-</details>
-<details>
-<summary>Где можно дополнительно почитать про SADT?</summary>
-
-Например, в [этой](http://dit.isuct.ru/IVT/BOOKS/CASE/case8/sadt_index.htm) электронной книге
-
-</details>
-
-<details>
-<summary>Как правильно загрузить html-версию проекта на github? </summary>
+<summary>Как загрузить html-версию проекта на github? </summary>
 <br>
 <p>Открыть проект в веб-браузере.</p>
 <img src="https://github.com/VarvariucA/VarvariucA.github.io/blob/master/Guide/html%20(1).png?raw=true">
@@ -42,9 +31,20 @@
 <p>1) Чтобы всё это работало, нужно чтобы название вашего аккаунта и название вашего репозитория совпадали (например, аккаунт keksylka, репозиторий keksylka.github.io ).</p>
 <p>2) После изменений/добавлений html-файлов должно пройти немного времени (1-2 минуты), чтобы можно было увидеть результаты изменений.  </p>
 <p>3) если просто перейти по ссылке <ваш репозиторий>.github.io , то github в первом приоритете автоматически обработает и откроет файл index.html, а если такого не будет, то откроет файл readme.md .</p>
-
-
-
-
+</details>
+<details>
+<summary>Как загрузить IDEF0-диаграмму в свой репозиторий?</summary>
+<p>Есть 2 способа:</p>
+<p></p>
+<p></p>
 
 </details>
+<details>
+<summary>Где можно дополнительно почитать про SADT?</summary>
+
+Например, в [этой](http://dit.isuct.ru/IVT/BOOKS/CASE/case8/sadt_index.htm) электронной книге
+
+</details>
+
+
+
