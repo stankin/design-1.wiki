@@ -18,7 +18,7 @@
 </details>
 
 <details>
-<summary>Как правильно загружать html-версию модели на github?</summary>
+<summary>Как правильно загрузить html-версию проекта на github? </summary>
 <br>
 <p>Открыть проект в веб-браузере.</p>
 <img src="https://github.com/VarvariucA/VarvariucA.github.io/blob/master/Guide/html%20(1).png?raw=true">
