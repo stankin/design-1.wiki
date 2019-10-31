@@ -35,8 +35,14 @@
 <details>
 <summary>Как загрузить IDEF0-диаграмму в свой репозиторий?</summary>
 <p>Есть 2 способа:</p>
+<p>Способ 1: загрузить файл проекта (.rsf) в репозиторий </p>
+<img src="https://github.com/VarvariucA/VarvariucA.github.io/blob/master/Guide/html%20(7).png?raw=true">
+<img src="https://github.com/VarvariucA/VarvariucA.github.io/blob/master/Guide/html%20(10).png?raw=true">
+<p>Способ 2, который является более верным: загрузить скриншоты всех диаграмм проекта в репозиторий. </p>
 <p></p>
 <p></p>
+<p></p>
+
 
 </details>
 <details>
