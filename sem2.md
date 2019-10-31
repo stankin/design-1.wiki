@@ -295,7 +295,11 @@
 
 3	[Войтенко	Вадим](https://github.com/waditi/waditi.github.io)     
 4	[Гепнер	Иван](https://github.com/UNKNOWN/wiki/labs-2019)   
-5	[Демьянок	Никита](https://github.com/UNKNOWN/wiki/labs-2019)    
+5	[Демьянок	Никита](https://github.com/UNKNOWN/wiki/labs-2019) 
+1. Плохая система: Магнитная подушка - левитрон - комната
+
+2. Система с целью: Приложение - смартфон - система сотовой связи 
+   
 6	[Дерменжи	Мария](https://github.com/Keksylka/Keksylka.github.io)    
  1. "Плохая" система:
       * Система - женская сумка
