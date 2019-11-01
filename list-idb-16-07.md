@@ -7,7 +7,7 @@
 3	[Войтенко	Вадим](https://github.com/waditi/waditi.github.io)     
 4	[Гепнер	Иван](https://github.com/IvanGPN/IvanGPN.github.IO)   
 5	[Демьянок	Никита](https://github.com/UNKNOWN/wiki/labs-2019)    
-6	[Дерменжи	Мария](https://github.com/Keksylka/Keksylka.github.io)   
+6	[Дерменжи	Мария](https://github.com/Keksylka/RepositoryOtDermenzhi)   
 7	[Искандерова	Лорена](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io)   
 8	[Казюканов	Егор](https://github.com/egorkazyukanov/egorkazyukanov.github.io)   
 9	[Кузиев	Джамшид](https://github.com/kuziev16-07)   
