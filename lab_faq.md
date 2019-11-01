@@ -23,7 +23,7 @@
 <p>4) В появившемся окне сохранения выбрать любую папку на компьютере, тип файла «Веб-страница полностью» и нажать кнопку «Сохранить».</p>
 <img src="https://github.com/VarvariucA/VarvariucA.github.io/blob/master/Guide/html%20(4).png?raw=true">
 <p>5) После этих действий на компьютере должны появится html-файл и папка с ресурсами (в этой папке как раз и будут все нужные для отчёта картинки).</p>
-<img src="https://github.com/VarvariucA/VarvariucA.github.io/blob/master/Guide/html%20(5).png?raw=true">
+<img src="https://github.com/VarvariucA/VarvariucA.github.io/blob/master/Guide/html%20(5.1).png?raw=true">
 <p>6) Далее следует загрузить эту папку с ресурсами (или просто картинки) в личный репозиторий на github. Нужно нажать кнопку «Upload files».</p>
 <img src="https://github.com/VarvariucA/VarvariucA.github.io/blob/master/Guide/html%20(6).png?raw=true">
 <p>7) И загрузить картинки на github (либо перетянуть мышкой на страницу, либо выбрать нужные после нажатия кнопки «choose your files», но учтите, что при втором способе папка не создастся сама и её нужно будет создать вручную).</p>
