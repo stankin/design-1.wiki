@@ -19,7 +19,6 @@
 1	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)     
 2	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
 3	[Дьяков	Александр](https://github.com/diakovav/diakovav.github.io/wiki/labs-2019) 
-
 4	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019) 
 5	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019)   
 6	[Мавлетдинов	Ринат](https://github.com/UNKNOWN/wiki/labs-2019) 
