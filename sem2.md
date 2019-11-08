@@ -11,6 +11,8 @@
 
 > Ответы нужно записывать прямо здесь:
 
+[[ИДБ-16-07|https://github.com/stankin/design-1/wiki/sem2/#%D0%98%D0%94%D0%91-16-07]]
+
 ## ИДБ-16-05	
 		
 1	[Анисимова	Полина](https://github.com/UNKNOWN/wiki/labs-2019)   
