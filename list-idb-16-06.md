@@ -2,7 +2,7 @@
 
 ## ИДБ-16-06
 
-1	[Абрамов	Алексей](https://github.com/Abramov-Al/Abrabov.github.io)   
+1	[Абрамов	Алексей](https://github.com/Abramov-Al/Abramov.github.io)   
 2	[Агапов	Даниил](https://github.com/papintrydaga/papintrydaga.github.io)   
 3	[Архипов	Семён](https://github.com/sarkhipov-stankin/sarkhipov-stankin.github.io)   
 4	[Аскаров	Владислав](https://github.com/UNKNOWN/wiki/labs-2019)   
