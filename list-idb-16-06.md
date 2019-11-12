@@ -25,4 +25,4 @@
 21	[Сурков	Кирилл](https://github.com/Spammen/Laba)   
 22	[Черняк	Николай](https://github.com/cmpunk551/labs)   
 23	[Чистякова	Ксения](https://github.com/Kseniia-68/Ksenia-68.github.io)   
-24	[Якубова	Вероника](https://github.com/Hoshi089/VeronikaYakubova.github.io)   
+24	[Якубова	Вероника](https://github.com/Hoshi089/VeronikaYakubova.github.io/wiki/VKR)   
