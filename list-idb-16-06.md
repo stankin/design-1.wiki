@@ -18,7 +18,7 @@
 14	[Куканова	Марина](https://github.com/Stankin-Kukanova/KukanovaMarina.github.io)   
 15	[Лякишева	Марина](https://github.com/OculusDei/PIS/blob/master/README.md)   
 16	[Роменкова	Маргарита](https://romenkova.github.io/)   
-17	[Рубцов	Леонид](https://github.com/Stio001/tutu2)   
+17	[Рубцов	Леонид](https://github.com/Stio001/tutu2) [Курсовая](https://github.com/Stio001/kursovaya)
 18	[Рудов	Илья](https://github.com/UNKNOWN/wiki/labs-2019)   
 19	[Саберов	Ринат](https://github.com/Rinat888/rinat888.github.io)   
 20	[Степаненков	Иван](https://github.com/UNKNOWN/wiki/labs-2019)   
