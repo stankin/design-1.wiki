@@ -15,7 +15,7 @@
 11	[Гуров	Александр](https://github.com/GurovAA/guraa.github.io)   
 12	[Ильин	Даниил](https://github.com/Daniil-Ilin/Daniil-Ilin.github.io)   
 13	[Консулова	Анна](https://github.com/AnnKons/stankin)   
-14	[Куканова	Марина](https://github.com/Stankin-Kukanova/KukanovaMarina.github.io)   
+14	[Куканова	Марина](https://github.com/Stankin-Kukanova/KukanovaMarina.github.io --- [Курсовая](https://github.com/Stankin-Kukanova/Kursovay.git))   
 15	[Лякишева	Марина](https://github.com/OculusDei/PIS/blob/master/README.md)   
 16	[Роменкова	Маргарита](https://romenkova.github.io/)   
 17	[Рубцов	Леонид](https://github.com/Stio001/tutu2) --- [Курсовая](https://github.com/Stio001/kursovaya)    
