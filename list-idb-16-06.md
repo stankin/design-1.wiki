@@ -23,6 +23,6 @@
 19	[Саберов	Ринат](https://github.com/Rinat888/rinat888.github.io)   
 20	[Степаненков	Иван](https://github.com/UNKNOWN/wiki/labs-2019)   
 21	[Сурков	Кирилл](https://github.com/Spammen/Laba)   
-22	[Черняк	Николай](https://github.com/cmpunk551/labs)   
+22	[Черняк	Николай](https://github.com/cmpunk551/labs) --- [Курсовая](https://github.com/cmpunk551/courseWork)
 23	[Чистякова	Ксения](https://github.com/Kseniia-68/Ksenia-68.github.io)   
 24	[Якубова	Вероника](https://github.com/Hoshi089/VeronikaYakubova.github.io)    --- [Курсовая](https://github.com/Hoshi089/VeronikaYakubova.github.io/wiki/VKR) 
