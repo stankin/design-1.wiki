@@ -20,7 +20,7 @@
 2	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
 3	[Дьяков	Александр](https://github.com/diakovav/diakovav.github.io/wiki/labs-2019)     
 4	[Колгатин	Денис](https://github.com/UNKNOWN/wiki/labs-2019)     
-5	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019)   
+5	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019) ---  [Курсовая](https://github.com/z-lis/z-lis.github.io/wiki/VKR)<br>
 6	[Мавлетдинов	Ринат](https://github.com/MavletdinovR/MavletdinovR.github.io/wiki/labs-2019)     
 7       [Маслихин	Вадим](https://github.com/vmaslikhin1/4kurs/wiki/Labs-19)     
 8	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/labs-2019)      
