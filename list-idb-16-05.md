@@ -13,7 +13,7 @@
 8	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
 9	[Морозов	Виктор](https://github.com/UNKNOWN/wiki/labs-2019)       
 10	[Тараненко	Андрей](https://github.com/kilzone007/kilzone007.github.io/wiki/labs-2019)          
-11	[Чистякова	Евгения](https://github.com/ChistyakovaE/ChistyakovaE.github.io/wiki/labs-2019)   
+11	[Чистякова	Евгения](https://github.com/ChistyakovaE/ChistyakovaE.github.io/wiki/labs-2019) --- [Курсовая работа](https://github.com/ChistyakovaE/ChistyakovaE.github.io/wiki/VKR)<br>
 
 ### Подгруппа Б
 1	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)     
