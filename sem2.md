@@ -461,8 +461,7 @@
 
 
   
-22. [Чебыкин	Герман](https://github.com/GermanChebykin/GermanChebykin.github.io)  
-
+  22.   [Чебыкин	Герман](https://github.com/GermanChebykin/GermanChebykin.github.io)  
 
 1. Плохая система:
 
