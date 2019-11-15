@@ -457,8 +457,11 @@
 2. Хорошая система: 
   * Система: город.
   * Подсистема: улица.
-  * Надсистема: страна.   
-22	[Чебыкин	Герман](https://github.com/GermanChebykin/GermanChebykin.github.io)  
+  * Надсистема: страна. 
+
+
+  
+22. [Чебыкин	Герман](https://github.com/GermanChebykin/GermanChebykin.github.io)  
 
 1.  Плохая система:
 
