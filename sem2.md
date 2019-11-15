@@ -458,6 +458,24 @@
   * Система: город.
   * Подсистема: улица.
   * Надсистема: страна.   
-22	[Чебыкин	Герман](https://github.com/GermanChebykin/GermanChebykin.github.io)   
+22	[Чебыкин	Герман](https://github.com/GermanChebykin/GermanChebykin.github.io)  
+
+Плохая система:
+
+Система - стул
+Подсистема - ткань в обивке
+Надсистема - кухня
+
+
+
+Хорошая система:
+
+Система - система СКУД в офисном здании
+Подсистема - турникет
+Надсистема - проходная в офисе
+
+
+
+ 
 23	[Шаров	Илья](https://github.com/UNKNOWN/wiki/labs-2019)   
 24	[Шаров	Михаил](https://github.com/UNKNOWN/wiki/labs-2019)   
