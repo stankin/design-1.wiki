@@ -6,7 +6,7 @@
 2	[Бойкова	Алена](https://github.com/BoykovaAS/BoykovaAS.github.io)    
 3	[Войтенко	Вадим](https://github.com/waditi/waditi.github.io)     
 4	[Гепнер	Иван](https://github.com/IvanGPN/IvanGPN.github.IO)   
-5	[Демьянок	Никита](ndemyanok-stankin.github.io)    
+5	[Демьянок	Никита](https://github.com/ndemyanok-stankin/ndemyanok-stankin.github.io)    
 6	[Дерменжи	Мария](https://github.com/Keksylka/RepositoryOtDermenzhi)   
 7	[Искандерова	Лорена](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io)   
 8	[Казюканов	Егор](https://github.com/egorkazyukanov/egorkazyukanov.github.io)   
