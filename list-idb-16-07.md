@@ -8,7 +8,7 @@
 4	[Гепнер	Иван](https://github.com/IvanGPN/IvanGPN.github.IO)   
 5	[Демьянок	Никита](https://github.com/ndemyanok-stankin/ndemyanok-stankin.github.io)    
 6	[Дерменжи	Мария](https://github.com/Keksylka/RepositoryOtDermenzhi)   
-7	[Искандерова	Лорена](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io)   
+7	[Искандерова	Лорена](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io/wiki/VKR)   
 8	[Казюканов	Егор](https://github.com/egorkazyukanov/egorkazyukanov.github.io)   
 9	[Кузиев	Джамшид](https://github.com/kuziev16-07)   
 10	[Майоров	Павел](https://github.com/MaiorovP/MaiorovP.github.io)   
