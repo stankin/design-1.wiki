@@ -18,7 +18,7 @@
 14	[Попова	Мария](https://github.com/isagel/isagel.github.io)   
 15	[Сергеев	Андрей](https://github.com/Andreyfrech/Andreyfrech.github.io) - [Курсовая работа](https://github.com/Andreyfrech/Andreyfrech.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)   
 16	[Скворцов	Антон](https://github.com/CapitCamel/CapitanCamel.github.io)   
-17	[Слученкова	Мария](https://github.com/hrjukke/hrjukke.github.io) 
+17	[Слученкова	Мария](https://github.com/hrjukke/hrjukke.github.io) - [Курсовая работа](https://github.com/hrjukke/hrjukke.github.io/wiki/Kursovaya)
 18	[Стражева	Елена](https://github.com/StrazhevaEK/StrazhevaEK.github.io) - [Курсовая работа](https://github.com/StrazhevaEK/StrazhevaEK.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)   
 19	[Тарбаев	Владимир](https://github.com/UNKNOWN/wiki/labs-2019)   
 20	[Толокольникова	Анастасия](https://github.com/AnastasyTol/AnastasyTol.github.io) - [Курсовая работа](https://github.com/AnastasyTol/AnastasyTol.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)  
