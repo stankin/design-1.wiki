@@ -31,7 +31,8 @@
 * Подсистема - прайс-лист
 * Надсистема - салон красоты
   
-8	[Касимовский	Алексей](https://github.com/kasimovskiy/github.io/wiki/Seminars#%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-2)   
+8	[Касимовский	Алексей](https://github.com/kasimovskiy/github.io/wiki/Seminars#%D0%A1%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-2) 
+  
 9	[Колгатин	Денис](https://github.com/DenisKolgatin/-2019)   
 1. Плохая система:
 * Система - экран ноутбука.
@@ -42,6 +43,7 @@
 * Система - автоматизация учета доходов и расходов мебельного магазина.
 * Подсистема - сбор данных о продажах.
 * Надсистема - составление бухгалтерского отчета для налоговой службы.
+
 10      [Кулаков	Константин](https://github.com/UNKNOWN/wiki/labs-2019)   
 11	[Лаверычев	Максим](https://github.com/LaverychevM/laverychevM.github.io/wiki/Seminars)
 1. Плохая система:
