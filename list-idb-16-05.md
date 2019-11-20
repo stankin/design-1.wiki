@@ -19,7 +19,7 @@
 1	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)     
 2	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
 3	[Дьяков	Александр](https://github.com/diakovav/diakovav.github.io/wiki/labs-2019)     
-4	[Колгатин	Денис](https://github.com/stankin/design-1/wiki/list-idb-16-05/_edit)     
+4	[Колгатин	Денис](https://github.com/DenisKolgatin/-2019/blob/master/README.md)     
 5	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019) ---  [Курсовая работа](https://github.com/z-lis/z-lis.github.io/wiki/VKR)<br>
 6	[Мавлетдинов	Ринат](https://github.com/MavletdinovR/MavletdinovR.github.io/wiki/labs-2019)     
 7       [Маслихин	Вадим](https://github.com/vmaslikhin1/4kurs/wiki/Labs-19)     
