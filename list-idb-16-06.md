@@ -13,8 +13,7 @@
 9	[Галиулин	Фуркат](https://github.com/LsFurkat/LsFurkat.github.io)   
 10	[Горланова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
 11	[Гуров	Александр](https://github.com/GurovAA/guraa.github.io)   
-12	[Ильин	Даниил](https://github.com/Daniil-Ilin/Daniil-Ilin.github.io) --- [Курсовая]
-(https://github.com/Daniil-Ilin/Kursovaja-Ilin.github.io)   
+12	[Ильин	Даниил](https://github.com/Daniil-Ilin/Daniil-Ilin.github.io) --- [Курсовая](https://github.com/Daniil-Ilin/Kursovaja-Ilin.github.io)   
 13	[Консулова	Анна](https://github.com/AnnKons/stankin)   --- [Курсовая](https://github.com/AnnKons/stankin/wiki/Лабораторная-работа-4) 
 
 14	[Куканова	Марина](https://github.com/Stankin-Kukanova/KukanovaMarina.github.io)    --- [Курсовая](https://github.com/Stankin-Kukanova/Kursovik)   
