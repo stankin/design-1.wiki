@@ -4,7 +4,7 @@
 
 1	[Абрамов	Алексей](https://github.com/Abramov-Al/Abramov.github.io)   
 2	[Агапов	Даниил](https://github.com/papintrydaga/papintrydaga.github.io)   
-3	[Архипов	Семён](https://github.com/sarkhipov-stankin/sarkhipov-stankin.github.io) ---[Курсовая](https://github.com/SArkhipov-Stankin/Kursovaya)  
+3	[Архипов	Семён](https://github.com/sarkhipov-stankin/sarkhipov-stankin.github.io) --- [Курсовая](https://github.com/SArkhipov-Stankin/Kursovaya)  
 4	[Аскаров	Владислав](https://github.com/UNKNOWN/wiki/labs-2019)   
 5	[Бабаян	Эрнест](https://github.com/Ernest0-Production/IDB-16-06)   
 6	[Беседин	Богдан](https://github.com/sggst/Besedin.github.io)   
@@ -13,7 +13,8 @@
 9	[Галиулин	Фуркат](https://github.com/LsFurkat/LsFurkat.github.io)   
 10	[Горланова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
 11	[Гуров	Александр](https://github.com/GurovAA/guraa.github.io)   
-12	[Ильин	Даниил](https://github.com/Daniil-Ilin/Daniil-Ilin.github.io)   
+12	[Ильин	Даниил](https://github.com/Daniil-Ilin/Daniil-Ilin.github.io) --- [Курсовая]
+(https://github.com/Daniil-Ilin/Kursovaja-Ilin.github.io)   
 13	[Консулова	Анна](https://github.com/AnnKons/stankin)   --- [Курсовая](https://github.com/AnnKons/stankin/wiki/Лабораторная-работа-4) 
 
 14	[Куканова	Марина](https://github.com/Stankin-Kukanova/KukanovaMarina.github.io)    --- [Курсовая](https://github.com/Stankin-Kukanova/Kursovik)   
