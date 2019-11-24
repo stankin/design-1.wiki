@@ -16,7 +16,7 @@
 12	[Ильин	Даниил](https://github.com/Daniil-Ilin/Daniil-Ilin.github.io) ---[Курсовая](https://github.com/Daniil-Ilin/Kursovaja-Ilin.github.io)      
 13	[Консулова	Анна](https://github.com/AnnKons/stankin)   --- [Курсовая](https://github.com/AnnKons/stankin/wiki/Лабораторная-работа-4)       
 14	[Куканова	Марина](https://github.com/Stankin-Kukanova/KukanovaMarina.github.io)    --- [Курсовая](https://github.com/Stankin-Kukanova/Kursovik)   
-15	[Лякишева	Марина](https://github.com/OculusDei/PIS/blob/master/README.md)   --- [Курсовая](https://github.com/OculusDei/PIS_2/blob/master/README.md)
+15	[Лякишева	Марина](https://github.com/OculusDei/PIS/blob/master/README.md)   --- [Курсовая](https://github.com/OculusDei/PIS_2/blob/master/README.md)     
 16	[Роменкова	Маргарита](https://romenkova.github.io/)   
 17	[Рубцов	Леонид](https://github.com/Stio001/tutu2) --- [Курсовая](https://github.com/Stio001/kursovaya)    
 18	[Рудов	Илья](https://github.com/riccchforever/Laboratornie)   
