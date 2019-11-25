@@ -4,7 +4,7 @@
 
 ### Подгруппа А		
 1	[Анисимова	Полина](https://github.com/UNKNOWN/wiki/labs-2019)   
-2	[Васильева	Анастасия](https://github.com/UNKNOWN/wiki/labs-2019)   
+2	[Васильева	Анастасия](https://github.com/vasilevaAE/github.io/wiki)   
 3	[Гёнен	Дарья](https://github.com/GenenD/GenenD.github.io/wiki/labs_2019)      
 4	[Есипова	Анна](https://github.com/EsipovaA/EsipovaA.github.io/wiki/Labs-2019)   
 5	[Касимовский	Алексей](https://github.com/kasimovskiy/github.io/wiki/labs-2019)   
