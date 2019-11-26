@@ -21,7 +21,7 @@
 3	[Дьяков	Александр](https://github.com/diakovav/diakovav.github.io/wiki/labs-2019)     
 4	[Колгатин	Денис](https://github.com/DenisKolgatin/-2019/blob/master/README.md)     
 5	[Лисица	Захар](https://github.com/z-lis/z-lis.github.io/wiki/labs-2019) ---  [Курсовая работа](https://github.com/z-lis/z-lis.github.io/wiki/VKR)<br>
-6	[Мавлетдинов	Ринат](https://github.com/MavletdinovR/MavletdinovR.github.io/wiki/labs-2019)     
+6	[Мавлетдинов	Ринат](https://github.com/MavletdinovR/MavletdinovR.github.io/wiki/labs-2019) ---  [Курсовая работа](https://github.com/MavletdinovR/MavletdinovR.github.io/wiki/VKR)<br>    
 7       [Маслихин	Вадим](https://github.com/vmaslikhin1/4kurs/wiki/Labs-19)     
 8	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/labs-2019)      
 9	[Семионова	Анастасия](https://github.com/semionovaa/github.io/wiki/labs-2019) --- [Курсовая работа](https://github.com/semionovaa/github.io/wiki/VKR)     
