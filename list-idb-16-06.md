@@ -3,7 +3,7 @@
 ## ИДБ-16-06
 
 1	[Абрамов	Алексей](https://github.com/Abramov-Al/Abramov.github.io)   
-2	[Агапов	Даниил](https://github.com/papintrydaga/papintrydaga.github.io)   
+2	[Агапов	Даниил](https://github.com/papintrydaga/papintrydaga.github.io) --- [Курсовая](https://github.com/papintrydaga/papintrydaga.github.io/wiki/Курсовая-работа)   
 3	[Архипов	Семён](https://github.com/sarkhipov-stankin/sarkhipov-stankin.github.io) --- [Курсовая](https://github.com/SArkhipov-Stankin/Kursovaya)  
 4	[Аскаров	Владислав](https://github.com/UNKNOWN/wiki/labs-2019)   
 5	[Бабаян	Эрнест](https://github.com/Ernest0-Production/IDB-16-06) --- [Курсовая](https://github.com/Ernest0-Production/IDB-16-06/wiki/Тема-курсовой)   
