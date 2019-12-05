@@ -5,7 +5,7 @@
 1	[Бада	Олуватимилехин](https://github.com/tosin1307/Tosin1307.github.io)   
 2	[Бойкова	Алена](https://github.com/BoykovaAS/BoykovaAS.github.io) - [Курсовая работа](https://github.com/BoykovaAS/BoykovaAS.github.io/wiki/VKR)             
 3	[Войтенко	Вадим](https://github.com/waditi/waditi.github.io)     
-4	[Гепнер	Иван](https://github.com/IvanGPN/IvanGPN.github.IO)   
+4	[Гепнер	Иван](https://github.com/IvanGPN/IvanGPN.github.IO) - [Курсовая работа](https://github.com/IvanGPN/IvanGPN.github.IO/wiki/VKR)  
 5	[Демьянок	Никита](https://github.com/ndemyanok-stankin/ndemyanok-stankin.github.io)    
 6	[Дерменжи	Мария](https://github.com/Keksylka/RepositoryOtDermenzhi) - [Курсовая работа](https://github.com/Keksylka/RepositoryOtDermenzhi/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82)   
 7	[Искандерова	Лорена](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io) - [Курсовая работа](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io/wiki/VKR)   
