@@ -8,7 +8,6 @@
 3	[Гёнен	Дарья](https://github.com/GenenD/GenenD.github.io/wiki/labs_2019)      
 4	[Есипова	Анна](https://github.com/EsipovaA/EsipovaA.github.io/wiki/Labs-2019)   
 5	[Касимовский	Алексей](https://github.com/kasimovskiy/github.io/wiki/VKR)
-
 6       [Кулаков	Константин](https://github.com/EniLyks/Repository-For-Wiki/wiki/Курсовая--2019)   
 7	[Лаверычев	Максим](https://github.com/LaverychevM/laverychevM.github.io/wiki/VKR)   
 8	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
