@@ -14,7 +14,7 @@
 10	[Майоров	Павел](https://github.com/MaiorovP/MaiorovP.github.io)   
 11	[Махмудов	Бобурбек](https://github.com/bobs4462/bobs4462.github.io/) - [Курсовая работа](https://github.com/bobs4462/bobs4462.github.io/wiki)   
 12	[Мельникова	Влада](https://github.com/UNKNOWN/wiki/labs-2019)   
-13	[Мулляминов	Роман](https://github.com/UNKNOWN/wiki/labs-2019)   
+13	[Мулляминов	Роман](https://github.com/roman-zm/roman-zm.github.io)   
 14	[Попова	Мария](https://github.com/isagel/isagel.github.io)   
 15	[Сергеев	Андрей](https://github.com/Andreyfrech/Andreyfrech.github.io) - [Курсовая работа](https://github.com/Andreyfrech/Andreyfrech.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)   
 16	[Скворцов	Антон](https://github.com/CapitCamel/CapitanCamel.github.io)   
