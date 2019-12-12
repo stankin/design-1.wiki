@@ -82,7 +82,7 @@
 - Значимость - облегчение работы сотрудников магазина.
 - Ограниченность во времени - цель надо достигнуть до 31.10.2019.
 
-4	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
+4	[Глазунов	Николай](https://github.com/GlazunovN/GlazunovN.github.io/wiki)   
 5	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
 6	[Дьяков	Александр](https://github.com/UNKNOWN/wiki/labs-2019)   
 7	[Есипова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
