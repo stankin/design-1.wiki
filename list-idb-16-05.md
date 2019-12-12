@@ -16,7 +16,7 @@
 11	[Чистякова	Евгения](https://github.com/ChistyakovaE/ChistyakovaE.github.io/wiki/labs-2019) --- [Курсовая работа](https://github.com/ChistyakovaE/ChistyakovaE.github.io/wiki/VKR)<br>
 
 ### Подгруппа Б
-1	[Глазунов	Николай](https://github.com/UNKNOWN/wiki/labs-2019)     
+1	[Глазунов	Николай](https://github.com/GlazunovN/GlazunovN.github.io/wiki/labs-2019)     
 2	[Дмитренко	Сергей](https://github.com/UNKNOWN/wiki/labs-2019)   
 3	[Дьяков	Александр](https://github.com/diakovav/diakovav.github.io/wiki/labs-2019)     
 4	[Колгатин	Денис](https://github.com/DenisKolgatin/-2019/blob/master/README.md)     
