@@ -48,10 +48,32 @@
 </details>
 <details>
 <summary>Где можно дополнительно почитать про SADT?</summary>
-
+<br>
 Например, в [этой](http://dit.isuct.ru/IVT/BOOKS/CASE/case8/sadt_index.htm) электронной книге
 
 </details>
+
+<details>
+
+<summary>Как вставить картинку ссылкой на текст в формате PlantUML?</summary>
+<br>  
+
+[Полная ссылка на текст в репозитории](https://github.com/okoff/okoff.github.io/blob/master/oop/uml-4.txt)
+
+[Сокращенная ссылка на текст в репозитории](https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/uml-4.txt)
+
+### Исходный текст ссылки на генератор картинки:
+```
+![blah](http://www.plantuml.com/plantuml/proxy?
+idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/uml-4.txt)
+```
+### Результат:
+
+![blah](http://www.plantuml.com/plantuml/proxy?idx=0&src=https://raw.githubusercontent.com/okoff/okoff.github.io/master/oop/uml-4.txt)
+
+</details>
+
+
 
 
 
