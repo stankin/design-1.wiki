@@ -21,7 +21,6 @@
 17	[Рубцов	Леонид](https://github.com/Stio001/tutu2) --- [Курсовая](https://github.com/Stio001/kursovaya)    
 18	[Рудов	Илья](https://github.com/riccchforever/Laboratornie)   
 19	[Саберов	Ринат](https://github.com/Rinat888/rinat888.github.io) ---[Курсовая](https://github.com/Rinat888/rinat888.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)
-
 20	[Степаненков	Иван](https://github.com/UNKNOWN/wiki/labs-2019)   
 21	[Сурков	Кирилл](https://github.com/Spammen/Laba)   
 22	[Черняк	Николай](https://github.com/cmpunk551/labs) --- [Курсовая](https://github.com/cmpunk551/courseWork)    
