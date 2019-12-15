@@ -11,7 +11,7 @@
 7	[Искандерова	Лорена](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io) - [Курсовая работа](https://github.com/IskenderovaLorena/IskenderovaLorena.github.io/wiki/VKR)   
 8	[Казюканов	Егор](https://github.com/egorkazyukanov/egorkazyukanov.github.io)   
 9	[Кузиев	Джамшид](https://github.com/kuziev16-07)   
-10	[Майоров	Павел](https://github.com/MaiorovP/MaiorovP.github.io)   
+10	[Майоров	Павел](https://github.com/MaiorovP/MaiorovP.github.io) - [Курсовая работа](https://github.com/MaiorovP/MaiorovP.github.io/wiki/VKR)     
 11	[Махмудов	Бобурбек](https://github.com/bobs4462/bobs4462.github.io/) - [Курсовая работа](https://github.com/bobs4462/bobs4462.github.io/wiki)   
 12	[Мельникова	Влада](https://github.com/UNKNOWN/wiki/labs-2019)   
 13	[Мулляминов	Роман](https://github.com/roman-zm/roman-zm.github.io)   
