@@ -8,6 +8,7 @@
 4	[Аскаров	Владислав](https://github.com/UNKNOWN/wiki/labs-2019)   
 5	[Бабаян	Эрнест](https://github.com/Ernest0-Production/IDB-16-06) --- [Курсовая](https://github.com/Ernest0-Production/IDB-16-06/wiki/Тема-курсовой)   
 6	[Беседин	Богдан](https://github.com/sggst/Besedin.github.io) --- [Курсовая](https://github.com/sggst/Besedin.github.io/wiki)
+
 7	[Будагян Софья](https://github.com/sofiya1661/sofiya1661.github.io)         
 8	[Воронин	Андрей](https://github.com/Voronin98/Voronin.github.io) --- [Курсовая](https://github.com/Voronin98/Kursovaya)  
 9	[Галиулин	Фуркат](https://github.com/LsFurkat/LsFurkat.github.io)   
