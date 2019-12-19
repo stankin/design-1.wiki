@@ -11,7 +11,7 @@
 
 7	[Будагян Софья](https://github.com/sofiya1661/sofiya1661.github.io)         
 8	[Воронин	Андрей](https://github.com/Voronin98/Voronin.github.io) --- [Курсовая](https://github.com/Voronin98/Kursovaya)  
-9	[Галиулин	Фуркат](https://github.com/LsFurkat/LsFurkat.github.io) --- [Курсовая](https://github.com/LsFurkat/LsFurkat.github.io/wiki) 
+9	[Галиулин	Фуркат](https://github.com/LsFurkat/LsFurkat.github.io) --- [Курсовая](https://github.com/LsFurkat/LsFurkat.github.io/wiki)  
 10	[Горланова	Анна](https://github.com/UNKNOWN/wiki/labs-2019)   
 11	[Гуров	Александр](https://github.com/GurovAA/guraa.github.io)   
 12	[Ильин	Даниил](https://github.com/Daniil-Ilin/Daniil-Ilin.github.io) --- [Курсовая](https://github.com/Daniil-Ilin/Kursovaja-Ilin.github.io)      
