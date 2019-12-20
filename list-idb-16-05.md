@@ -4,7 +4,7 @@
 
 ### Подгруппа А		
 1	[Анисимова	Полина](https://github.com/UNKNOWN/wiki/labs-2019)   
-2	[Васильева	Анастасия](https://github.com/vasilevaAE/github.io/wiki) --[Курсовая работа](https://github.com/vasilevaAE/github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-(%D0%BB%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-4-6) 
+2	[Васильева	Анастасия](https://github.com/vasilevaAE/github.io/wiki) --[Курсовая работа] (https://github.com/vasilevaAE/github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-(%D0%BB%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-4-6)
 3	[Гёнен	Дарья](https://github.com/GenenD/GenenD.github.io/wiki/labs_2019) --- [Курсовая работа](https://github.com/GenenD/GenenD.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)   
 4	[Есипова	Анна](https://github.com/EsipovaA/EsipovaA.github.io/wiki/Labs-2019) --- [Курсовая работа](https://github.com/EsipovaA/EsipovaA.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)<br>  
 5	[Касимовский	Алексей](https://github.com/kasimovskiy/github.io/wiki/VKR)   
