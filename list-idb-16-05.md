@@ -27,4 +27,4 @@
 8	[Ружейников	Михаил](https://github.com/mihloruj/mihloruj.github.io/wiki/labs-2019) --- [Курсовая работа](https://github.com/mihloruj/mihloruj.github.io/wiki/VKR)     
 9	[Семионова	Анастасия](https://github.com/semionovaa/github.io/wiki/labs-2019) --- [Курсовая работа](https://github.com/semionovaa/github.io/wiki/VKR)     
 10      [Соловьева	Людмила](https://github.com/UNKNOWN/wiki/labs-2019)  
-11	[Фролов	        Юрий](https://github.com/UNKNOWN/wiki/labs-2019)  
+11	[Фролов	        Юрий](https://github.com/UNKNOWN/wiki/labs-2019)  ---  [Курсовая работа](https://github.com/LafASay/VKR/blob/master/README.md)<br>   
