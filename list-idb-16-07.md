@@ -2,7 +2,7 @@
 
 ## ИДБ-16-07
 
-1	[Бада	Олуватимилехин](https://github.com/tosin1307/Tosin1307.github.io)   
+1	[Бада	Олуватимилехин](https://github.com/tosin1307/Tosin1307.github.io) - [Курсовая работа](https://github.com/tosin1307/Tosin1307.github.io/wiki)   
 2	[Бойкова	Алена](https://github.com/BoykovaAS/BoykovaAS.github.io) - [Курсовая работа](https://github.com/BoykovaAS/BoykovaAS.github.io/wiki/%D0%92%D0%9A%D0%A0)             
 3	[Войтенко	Вадим](https://github.com/waditi/waditi.github.io)     
 4	[Гепнер	Иван](https://github.com/IvanGPN/IvanGPN.github.IO) - [Курсовая работа](https://github.com/IvanGPN/IvanGPN.github.IO/wiki/VKR)  
