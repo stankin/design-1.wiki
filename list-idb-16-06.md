@@ -20,7 +20,7 @@
 15	[Лякишева	Марина](https://github.com/OculusDei/PIS/blob/master/README.md)   --- [Курсовая](https://github.com/OculusDei/PIS_2/blob/master/README.md)     
 16	[Роменкова	Маргарита](https://romenkova.github.io/) --- [Курсовая](https://github.com/romenkova/kurs/)   
 17	[Рубцов	Леонид](https://github.com/Stio001/tutu2) --- [Курсовая](https://github.com/Stio001/kursovaya)    
-18	[Рудов	Илья](https://github.com/riccchforever/Laboratornie)   
+18	[Рудов	Илья](https://github.com/riccchforever/Laboratornie)    --- [Курсовая](https://github.com/Hoshi089/Rudov.Ilya.github.io)    
 19	[Саберов	Ринат](https://github.com/Rinat888/rinat888.github.io) ---[Курсовая](https://github.com/Rinat888/rinat888.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)
 
 20	[Степаненков	Иван](https://github.com/UNKNOWN/wiki/labs-2019)   
