@@ -11,7 +11,7 @@
 5	[Касимовский	Алексей](https://github.com/kasimovskiy/github.io/wiki/VKR) --- [Курсовая работа](https://github.com/kasimovskiy/github.io/wiki/VKR)  
 6       [Кулаков	Константин](https://github.com/EniLyks/Repository-For-Wiki/wiki/Курсовая--2019)   
 7	[Лаверычев	Максим](https://github.com/LaverychevM/laverychevM.github.io/wiki/labs-2019) --- [Курсовая работа](https://github.com/LaverychevM/laverychevM.github.io/wiki/VKR)   
-8	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   
+8	[Ларин	Николай](https://github.com/UNKNOWN/wiki/labs-2019)   Курсовая работа](https://github.com/NLarin/github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0)   
 9	[Морозов	Виктор](https://github.com/MorozovViktor/MorozovV.github.io) --- [Курсовая работа](https://github.com/MorozovViktor/MorozovV.github.io/wiki/VKR)       
 10	[Тараненко	Андрей](https://github.com/kilzone007/kilzone007.github.io/wiki/labs-2019) --- [Курсовая работа](https://github.com/kilzone007/kilzone007.github.io/wiki/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F-2019)         
 11	[Чистякова	Евгения](https://github.com/ChistyakovaE/ChistyakovaE.github.io/wiki/labs-2019) --- [Курсовая работа](https://github.com/ChistyakovaE/ChistyakovaE.github.io/wiki/VKR)<br>
