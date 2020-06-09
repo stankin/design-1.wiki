@@ -16,7 +16,7 @@
 14. [Понятия образования, обучения, подготовки](https://github.com/stankin/inet-2019/wiki/pedagogical14)
 15. [Понятия и основные способы приобретений знаний, умений, навыков](https://github.com/stankin/inet-2019/wiki/pedagogical15)
 16. [Основные математические методы, используемые в оценке знаний, умений, навыков](https://github.com/stankin/inet-2019/wiki/pedagogical16)
-17. [Понятие и основные стадии подготовки и проведения эксперимента](https://github.com/stankin/inet-2019/wiki/pedagogical-17-Rodionov-I.N.)
+17. [Понятие и основные стадии подготовки и проведения эксперимента](https://github.com/stankin/inet-2019/wiki/pedagogical17)
 18. [Понятия педагогического приема и педагогического эксперимента](https://github.com/stankin/inet-2019/wiki/pedagogical18)
 19. [Понятия тезиса, гипотезы, доказательства](https://github.com/stankin/inet-2019/wiki/pedagogical19)
 20. [Понятия проблемы, метода, результата](https://github.com/stankin/inet-2019/wiki/pedagogical20)
