@@ -21,6 +21,6 @@
 19. [Понятия тезиса, гипотезы, доказательства](https://github.com/stankin/inet-2019/wiki/pedagogical19) +
 20. [Понятия проблемы, метода, результата](https://github.com/stankin/inet-2019/wiki/pedagogical20) ?
 21. [Понятия информации, данных, модели](https://github.com/stankin/inet-2019/wiki/pedagogical21) +
-22. [Понятия доверенного источника, латентности и искажения информации](https://github.com/stankin/inet-2019/wiki/pedagogical22) -
+22. [Понятия доверенного источника, латентности и искажения информации](https://github.com/stankin/inet-2019/wiki/pedagogical22) +
 23. [Основные способы оценки и повышения качества данных](https://github.com/stankin/inet-2019/wiki/pedagogical23) +
 24. [Основные способы улучшения восприятия данных](https://github.com/stankin/inet-2019/wiki/pedagogical24) -
